@@ -1,0 +1,49 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794608686.612191 3411402 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794608692.144171 3411402 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794608697.525111 3411402 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1794608700.412059 3411402 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [3] players, transformer (30,691 parameters)
+iter    5  adv loss 0.0063  416s  NashConv  3p 3.3975
+iter   10  adv loss 0.0066  867s  NashConv  3p 2.3968
+iter   15  adv loss 0.0056  1319s  NashConv  3p 1.6686
+iter   20  adv loss 0.0051  1770s  NashConv  3p 1.3013
+iter   25  adv loss 0.0053  2227s  NashConv  3p 1.7981
+iter   30  adv loss 0.0051  2685s  NashConv  3p 1.4305
+iter   35  adv loss 0.0049  3138s  NashConv  3p 1.2965
+iter   40  adv loss 0.0051  3593s  NashConv  3p 1.3183
+iter   45  adv loss 0.0050  4054s  NashConv  3p 1.2569
+iter   50  adv loss 0.0051  4513s  NashConv  3p 1.1026
+iter   55  adv loss 0.0051  4970s  NashConv  3p 1.1342
+iter   60  adv loss 0.0050  5442s  NashConv  3p 1.0831
+iter   65  adv loss 0.0050  5997s  NashConv  3p 1.2601
+iter   70  adv loss 0.0050  6552s  NashConv  3p 1.2211
+iter   75  adv loss 0.0050  7103s  NashConv  3p 1.0586
+iter   80  adv loss 0.0051  7653s  NashConv  3p 1.0561
+iter   85  adv loss 0.0051  8198s  NashConv  3p 0.9958
+iter   90  adv loss 0.0049  8747s  NashConv  3p 1.1165
+iter   95  adv loss 0.0050  9297s  NashConv  3p 0.9159
+iter  100  adv loss 0.0050  9835s  NashConv  3p 0.9428
+iter  105  adv loss 0.0050  10387s  NashConv  3p 0.8699
+iter  110  adv loss 0.0048  10939s  NashConv  3p 0.8950
+iter  115  adv loss 0.0049  11500s  NashConv  3p 1.0346
+iter  120  adv loss 0.0048  12049s  NashConv  3p 0.9286
+iter  125  adv loss 0.0048  12590s  NashConv  3p 0.9685
+iter  130  adv loss 0.0048  13142s  NashConv  3p 1.1299
+iter  135  adv loss 0.0048  13697s  NashConv  3p 0.8629
+iter  140  adv loss 0.0047  14241s  NashConv  3p 0.8212
+iter  145  adv loss 0.0047  14798s  NashConv  3p 0.9154
+iter  150  adv loss 0.0048  15365s  NashConv  3p 0.8539
+iter  155  adv loss 0.0048  15919s  NashConv  3p 0.9801
+iter  160  adv loss 0.0048  16465s  NashConv  3p 0.9718
+iter  165  adv loss 0.0049  17001s  NashConv  3p 0.9122
+iter  170  adv loss 0.0048  17530s  NashConv  3p 0.8786
+iter  175  adv loss 0.0049  18071s  NashConv  3p 1.0117
+iter  180  adv loss 0.0048  18624s  NashConv  3p 1.0831
+iter  185  adv loss 0.0049  19168s  NashConv  3p 1.1661
+iter  190  adv loss 0.0049  19712s  NashConv  3p 0.9393
+iter  195  adv loss 0.0049  20292s  NashConv  3p 0.8079
+iter  200  adv loss 0.0048  20885s  NashConv  3p 1.4621
+Saved results/leduc_poker_3p_transformer_train_steps1000_lr0.003_seed2.csv

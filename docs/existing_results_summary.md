@@ -1,0 +1,54 @@
+Window: iterations 151-200. `mean ± sd` = over seeds of each seed's window mean; `95% CI` = t interval on that mean; `within` = average over seeds of the SD across checkpoints inside one run; `final` = last checkpoint, mean ± sd over seeds.
+
+| group | eval | seeds | window mean ± sd | 95% CI ± | within-run sd | final mean ± sd | adv val MSE | params | train h | notes |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| `kuhn_poker_2p_mlp_train_steps1000` | seen | 3 | 0.035 ± 0.005 | 0.012 | 0.010 | 0.033 ± 0.008 |  |  | 0.3 | 3 seeds |
+| `kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_features_train2-3p` | seen | 3 | 0.084 ± 0.018 | 0.046 | 0.062 | 0.064 ± 0.036 |  |  | 4.5 | 3 seeds |
+| `kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_playertokens_features_train2-3p` | seen | 3 | 0.063 ± 0.011 | 0.028 | 0.015 | 0.054 ± 0.003 |  |  | 5.6 | 3 seeds |
+| `kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_playertokens_train2-3p` | seen | 3 | 0.084 ± 0.021 | 0.051 | 0.050 | 0.074 ± 0.015 |  |  | 4.1 | 3 seeds |
+| `kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3-5p` | seen | 3 | 0.107 ± 0.008 | 0.019 | 0.043 | 0.093 ± 0.009 |  |  | 7.2 | 3 seeds |
+| `kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3p` | seen | 3 | 0.081 ± 0.018 | 0.045 | 0.049 | 0.073 ± 0.005 |  |  | 3.7 | 3 seeds |
+| `kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_train2-4p` | seen | 3 | 0.104 ± 0.018 | 0.045 | 0.040 | 0.087 ± 0.018 |  |  | 5.4 | 3 seeds |
+| `kuhn_poker_2p_transformer_train_steps1000` | seen | 3 | 0.042 ± 0.002 | 0.005 | 0.010 | 0.044 ± 0.013 |  |  | 6.9 | 3 seeds |
+| `kuhn_poker_2p_transformer_train_steps1000_lr0.003` | seen | 3 | 0.046 ± 0.003 | 0.008 | 0.015 | 0.065 ± 0.013 |  |  | 5.8 | 3 seeds |
+| `kuhn_poker_2p_transformer_train_steps1000_lr0.003_train2-3p` | seen | 3 | 0.058 ± 0.011 | 0.028 | 0.039 | 0.037 ± 0.000 |  |  | 5.9 | 3 seeds |
+| `kuhn_poker_2p_transformer_train_steps1000_lr0.003_train2-4p` | seen | 3 | 0.062 ± 0.020 | 0.050 | 0.033 | 0.059 ± 0.033 |  |  | 6.2 | 3 seeds |
+| `kuhn_poker_3p_mlp_train_steps1000` | seen | 3 | 0.054 ± 0.008 | 0.020 | 0.014 | 0.047 ± 0.003 |  |  | 0.9 | 3 seeds |
+| `kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_features_train2-3p` | seen | 3 | 0.152 ± 0.015 | 0.038 | 0.065 | 0.127 ± 0.016 |  |  | 4.5 | 3 seeds |
+| `kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_playertokens_features_train2-3p` | seen | 3 | 0.124 ± 0.003 | 0.006 | 0.023 | 0.125 ± 0.008 |  |  | 5.6 | 3 seeds |
+| `kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_playertokens_train2-3p` | seen | 3 | 0.149 ± 0.050 | 0.125 | 0.094 | 0.109 ± 0.020 |  |  | 4.1 | 3 seeds |
+| `kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3-5p` | seen | 3 | 0.175 ± 0.011 | 0.027 | 0.031 | 0.189 ± 0.042 |  |  | 7.2 | 3 seeds |
+| `kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3p` | seen | 3 | 0.157 ± 0.037 | 0.091 | 0.054 | 0.148 ± 0.037 |  |  | 3.7 | 3 seeds |
+| `kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_train2-4p` | unseen | 3 | 0.199 ± 0.011 | 0.028 | 0.067 | 0.184 ± 0.034 |  |  | 5.4 | 3 seeds |
+| `kuhn_poker_3p_transformer_train_steps1000_lr0.003` | seen | 3 | 0.068 ± 0.011 | 0.027 | 0.019 | 0.061 ± 0.010 |  |  | 3.2 | 3 seeds |
+| `kuhn_poker_3p_transformer_train_steps1000_lr0.003_train2-3p` | seen | 3 | 0.083 ± 0.019 | 0.048 | 0.046 | 0.082 ± 0.009 |  |  | 5.9 | 3 seeds |
+| `kuhn_poker_3p_transformer_train_steps1000_lr0.003_train2-4p` | unseen | 3 | 2.556 ± 0.508 | 1.261 | 0.581 | 2.368 ± 0.678 |  |  | 6.2 | 3 seeds |
+| `kuhn_poker_4p_mlp_train_steps1000` | seen | 3 | 0.073 ± 0.002 | 0.005 | 0.019 | 0.063 ± 0.002 |  |  | 1.0 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_features_train2-3p` | unseen | 3 | 0.487 ± 0.130 | 0.323 | 0.348 | 0.563 ± 0.429 |  |  | 4.5 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_finetuned_shared` | seen | 3 | 0.246 ± 0.018 | 0.044 | 0.049 | 0.253 ± 0.049 |  |  | 9.0 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_playertokens_features_train2-3p` | unseen | 3 | 3.017 ± 0.710 | 1.765 | 2.249 | 1.197 ± 1.084 |  |  | 5.6 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_playertokens_train2-3p` | unseen | 3 | 2.595 ± 0.623 | 1.548 | 1.972 | 1.837 ± 2.694 |  |  | 4.1 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_shared` | seen | 3 | 0.271 ± 0.034 | 0.084 | 0.050 | 0.228 ± 0.027 |  |  | 6.7 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3-5p` | unseen | 3 | 0.250 ± 0.011 | 0.028 | 0.034 | 0.251 ± 0.013 |  |  | 7.2 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3p` | unseen | 3 | 0.380 ± 0.033 | 0.083 | 0.067 | 0.326 ± 0.075 |  |  | 3.7 | 3 seeds |
+| `kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_train2-4p` | seen | 3 | 0.268 ± 0.045 | 0.112 | 0.067 | 0.270 ± 0.051 |  |  | 5.4 | 3 seeds |
+| `kuhn_poker_4p_transformer_train_steps1000_lr0.003_shared` | seen | 3 | 0.118 ± 0.009 | 0.023 | 0.022 | 0.103 ± 0.013 |  |  | 9.0 | 3 seeds |
+| `kuhn_poker_4p_transformer_train_steps1000_lr0.003_train2-3p` | unseen | 3 | 2.474 ± 0.045 | 0.111 | 0.207 | 2.427 ± 0.360 |  |  | 5.9 | 3 seeds |
+| `kuhn_poker_4p_transformer_train_steps1000_lr0.003_train2-4p` | seen | 3 | 0.128 ± 0.018 | 0.044 | 0.023 | 0.127 ± 0.018 |  |  | 6.2 | 3 seeds |
+| `kuhn_poker_5p_transformer_tokensrelative_train_steps1000_lr0.003_train2-3-5p` | seen | 3 | 0.378 ± 0.022 | 0.054 | 0.073 | 0.352 ± 0.015 |  |  | 7.2 | 3 seeds |
+| `leduc_poker_2p_mlp_train_steps1000` | seen | 3 | 0.401 ± 0.029 | 0.072 | 0.063 | 0.385 ± 0.051 |  |  | 0.5 | 3 seeds |
+| `leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_shared` | seen | 3 | 0.588 ± 0.075 | 0.187 | 0.093 | 0.746 ± 0.168 |  |  | 4.5 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000` | seen | 3 | 0.505 ± 0.018 | 0.044 | 0.066 | 0.479 ± 0.088 |  |  | 7.7 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003` | seen | 3 | 0.502 ± 0.058 | 0.143 | 0.190 | 0.415 ± 0.069 |  |  | 7.1 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_d_model128` | seen | 3 | 0.874 ± 0.068 | 0.170 | 0.168 | 0.922 ± 0.009 |  |  | 19.9 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_d_model64` | seen | 3 | 0.536 ± 0.012 | 0.031 | 0.093 | 0.528 ± 0.041 |  |  | 6.9 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_layers1` | seen | 3 | 0.515 ± 0.013 | 0.032 | 0.079 | 0.456 ± 0.019 |  |  | 2.9 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_layers4` | seen | 3 | 0.481 ± 0.029 | 0.072 | 0.076 | 0.445 ± 0.073 |  |  | 6.8 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_noseat` | seen | 3 | 0.563 ± 0.060 | 0.148 | 0.104 | 0.438 ± 0.072 |  |  | 4.1 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_shared` | seen | 3 | 0.565 ± 0.025 | 0.061 | 0.105 | 0.436 ± 0.024 |  |  | 4.3 | 3 seeds |
+| `leduc_poker_2p_transformer_train_steps1000_lr0.003_train2-3p` | seen | 3 | 0.832 ± 0.011 | 0.028 | 0.147 | 0.932 ± 0.180 |  |  | 9.1 | 3 seeds |
+| `leduc_poker_3p_mlp_train_steps1000` | seen | 3 | 0.808 ± 0.022 | 0.054 | 0.084 | 0.784 ± 0.044 |  |  | 0.8 | 3 seeds |
+| `leduc_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_train2p` | unseen | 3 | 4.865 ± 0.314 | 0.780 | 1.298 | 6.295 ± 1.529 |  |  | 4.5 | 3 seeds |
+| `leduc_poker_3p_transformer_train_steps1000_lr0.003` | seen | 3 | 1.016 ± 0.008 | 0.019 | 0.134 | 1.098 ± 0.320 |  |  | 5.6 | 3 seeds |
+| `leduc_poker_3p_transformer_train_steps1000_lr0.003_shared` | seen | 3 | 1.384 ± 0.107 | 0.266 | 0.190 | 1.447 ± 0.169 |  |  | 8.2 | 3 seeds |
+| `leduc_poker_3p_transformer_train_steps1000_lr0.003_train2-3p` | seen | 3 | 1.494 ± 0.062 | 0.155 | 0.126 | 1.424 ± 0.214 |  |  | 9.1 | 3 seeds |

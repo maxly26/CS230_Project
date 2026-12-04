@@ -1,0 +1,4 @@
+holdem_tokenmlp_armA_seed1 holdem_pilot.py --model tokenmlp --arm A --seed 1 --iterations 200 --traversals 300 --train-steps 1000 --batch-size 512 --eval-deals 20000 --out-dir results/diag_holdem/full
+holdem_tokenmlp_armB_seed1 holdem_pilot.py --model tokenmlp --arm B --seed 1 --iterations 200 --traversals 300 --train-steps 1000 --batch-size 512 --eval-deals 20000 --out-dir results/diag_holdem/full
+holdem_tokenmlp_armA_seed2 holdem_pilot.py --model tokenmlp --arm A --seed 2 --iterations 200 --traversals 300 --train-steps 1000 --batch-size 512 --eval-deals 20000 --out-dir results/diag_holdem/full
+holdem_tokenmlp_armB_seed2 holdem_pilot.py --model tokenmlp --arm B --seed 2 --iterations 200 --traversals 300 --train-steps 1000 --batch-size 512 --eval-deals 20000 --out-dir results/diag_holdem/full

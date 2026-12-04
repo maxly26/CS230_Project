@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+results/**/*_checkpoints/
+results/**/*.h5
+backups/

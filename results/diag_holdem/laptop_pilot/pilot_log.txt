@@ -1,0 +1,62 @@
+holdem_tokenmlp_armA_seed0: universal_poker(betting=limit,numPlayers=2,numRounds=4,blind=10 5,firstPlayer=2 1 1 1,numSuits=4,numRanks=13,numHoleCards=2,numBoardCards=0 3 1 1,raiseSize=10 10 20 20,maxRaises=3 4 4 4,bettingAbstraction=fcpa)
+inputs [32, 12], params 30179
+  it 1: traversal 11.4s (68577 nodes), adv train 8.1s, loss 0.01806, memories 13379/20561
+  it 2: traversal 28.8s (133105 nodes), adv train 8.2s, loss 0.03076, memories 43977/57563
+  it 3: traversal 26.6s (128822 nodes), adv train 8.5s, loss 0.03106, memories 75430/92325
+  it 4: traversal 16.1s (77550 nodes), adv train 8.3s, loss 0.02531, memories 92722/114764
+  it 5: traversal 17.5s (83075 nodes), adv train 7.9s, loss 0.02040, memories 110992/141266
+  reloaded policy: max |difference| on 512 inputs = 0.00e+00
+  vs random      :    +71.9 bb/100 (± 5.7 SE, 4000 hands)   [as BB +51, as SB +92]
+  vs always_call :     +1.1 bb/100 (± 3.4 SE, 4000 hands)   [as BB +9, as SB -7]
+  vs always_raise:    -22.8 bb/100 (± 11.6 SE, 4000 hands)   [as BB -17, as SB -29]
+  timing: traversal 100s, adv train 41s, policy train 5s, eval 2s; peak RSS 1047 MB
+Saved results_holdem_pilot/holdem_tokenmlp_armA_seed0.json / .csv / .policy.weights.h5
+      152.19 real       187.04 user        35.23 sys
+          1097367552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              601325  page reclaims
+                1583  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3574  voluntary context switches
+             3134281  involuntary context switches
+       1927785532753  instructions retired
+        674354254971  cycles elapsed
+           811160448  peak memory footprint
+holdem_tokenmlp_armB_seed0: universal_poker(betting=limit,numPlayers=2,numRounds=4,blind=10 5,firstPlayer=2 1 1 1,numSuits=4,numRanks=13,numHoleCards=2,numBoardCards=0 3 1 1,raiseSize=10 10 20 20,maxRaises=3 4 4 4,bettingAbstraction=fcpa)
+inputs [32, 14], params 30243
+  it 1: traversal 7.8s (56192 nodes), adv train 7.6s, loss 0.01777, memories 10944/16920
+  it 2: traversal 48.1s (229842 nodes), adv train 7.7s, loss 0.04019, memories 64882/80120
+  it 3: traversal 30.0s (136185 nodes), adv train 8.1s, loss 0.02929, memories 97207/119373
+  it 4: traversal 15.7s (77134 nodes), adv train 8.2s, loss 0.02259, memories 112535/143084
+  it 5: traversal 34.2s (167017 nodes), adv train 8.6s, loss 0.02270, memories 151763/190441
+  reloaded policy: max |difference| on 512 inputs = 0.00e+00
+  vs random      :   +202.1 bb/100 (± 7.2 SE, 4000 hands)   [as BB +206, as SB +199]
+  vs always_call :     +4.0 bb/100 (± 3.0 SE, 4000 hands)   [as BB +20, as SB -13]
+  vs always_raise:    -27.1 bb/100 (± 11.7 SE, 4000 hands)   [as BB +14, as SB -68]
+  timing: traversal 136s, adv train 40s, policy train 4s, eval 3s; peak RSS 962 MB
+Saved results_holdem_pilot/holdem_tokenmlp_armB_seed0.json / .csv / .policy.weights.h5
+      186.97 real       222.93 user        35.57 sys
+          1008467968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              675989  page reclaims
+                 217  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4852  voluntary context switches
+             3373287  involuntary context switches
+       2368068965907  instructions retired
+        790139148264  cycles elapsed
+           826544960  peak memory footprint

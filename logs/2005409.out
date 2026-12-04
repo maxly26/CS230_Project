@@ -1,0 +1,22 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795331728.646745 3960287 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795331728.736642 3960287 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795331732.656038 3960287 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1795331734.844586 3960287 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [2] players, transformer (30,627 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0110  282s  NashConv  2p 2.2458
+iter   10  adv loss 0.0082  517s  NashConv  2p 1.3027
+iter   15  adv loss 0.0075  766s  NashConv  2p 0.9377
+iter   20  adv loss 0.0074  1030s  NashConv  2p 1.4730
+iter   25  adv loss 0.0089  1298s  NashConv  2p 1.6347
+iter   30  adv loss 0.0099  1562s  NashConv  2p 1.3504
+iter   35  adv loss 0.0098  1836s  NashConv  2p 1.6692
+iter   40  adv loss 0.0099  2099s  NashConv  2p 1.5256
+iter   45  adv loss 0.0095  2353s  NashConv  2p 1.2063
+iter   50  adv loss 0.0098  2614s  NashConv  2p 1.3700
+iter   55  adv loss 0.0091  2855s  NashConv  2p 1.3186
+iter   60  adv loss 0.0090  3126s  NashConv  2p 1.1291
+Saved results/tune_mix_uniform/leduc_poker_2p_transformer_train_steps1000_lr0.003_mix-uniform_seed0.csv
+Saved results/tune_mix_uniform/leduc_poker_2p_transformer_train_steps1000_lr0.003_mix-uniform_seed0.policy.weights.h5

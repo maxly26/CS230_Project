@@ -1,0 +1,51 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794915675.225356 1376538 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1794915675.290553 1376538 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1794915677.678950 1376538 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1794915679.216340 1376538 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [2] players, zero-shot on [3], transformer (shared) (29,763 parameters)
+iter    5  adv loss 0.0114  387s  NashConv  2p 1.6284  3p 5.3533
+iter   10  adv loss 0.0099  782s  NashConv  2p 1.3667  3p 7.4265
+iter   15  adv loss 0.0082  1178s  NashConv  2p 1.1314  3p 8.1664
+iter   20  adv loss 0.0074  1566s  NashConv  2p 1.1396  3p 5.7159
+iter   25  adv loss 0.0071  1970s  NashConv  2p 0.7321  3p 5.3558
+iter   30  adv loss 0.0067  2370s  NashConv  2p 0.7730  3p 3.7092
+iter   35  adv loss 0.0072  2773s  NashConv  2p 0.9610  3p 3.7255
+iter   40  adv loss 0.0081  3202s  NashConv  2p 0.8609  3p 4.5342
+iter   45  adv loss 0.0085  3612s  NashConv  2p 0.8298  3p 4.1817
+iter   50  adv loss 0.0085  4023s  NashConv  2p 0.7411  3p 5.5667
+iter   55  adv loss 0.0080  4428s  NashConv  2p 0.6978  3p 4.8534
+iter   60  adv loss 0.0080  4825s  NashConv  2p 0.9586  3p 7.2833
+iter   65  adv loss 0.0081  5223s  NashConv  2p 0.7404  3p 4.6174
+iter   70  adv loss 0.0080  5648s  NashConv  2p 0.7898  3p 4.4538
+iter   75  adv loss 0.0079  6058s  NashConv  2p 0.7080  3p 4.7704
+iter   80  adv loss 0.0079  6474s  NashConv  2p 0.7878  3p 5.1795
+iter   85  adv loss 0.0076  6899s  NashConv  2p 0.7541  3p 4.2416
+iter   90  adv loss 0.0074  7310s  NashConv  2p 0.7159  3p 4.2863
+iter   95  adv loss 0.0072  7688s  NashConv  2p 0.7566  3p 4.8483
+iter  100  adv loss 0.0072  8089s  NashConv  2p 0.7533  3p 3.8433
+iter  105  adv loss 0.0073  8483s  NashConv  2p 0.6236  3p 3.9975
+iter  110  adv loss 0.0075  8873s  NashConv  2p 0.8337  3p 6.2756
+iter  115  adv loss 0.0073  9271s  NashConv  2p 0.7682  3p 5.2273
+iter  120  adv loss 0.0074  9665s  NashConv  2p 0.5005  3p 3.9176
+iter  125  adv loss 0.0073  10053s  NashConv  2p 0.4710  3p 4.0464
+iter  130  adv loss 0.0072  10442s  NashConv  2p 0.4942  3p 4.7369
+iter  135  adv loss 0.0076  10827s  NashConv  2p 0.5402  3p 3.7083
+iter  140  adv loss 0.0080  11210s  NashConv  2p 0.5790  3p 4.2663
+iter  145  adv loss 0.0079  11580s  NashConv  2p 0.4465  3p 4.7989
+iter  150  adv loss 0.0077  11959s  NashConv  2p 0.6860  3p 6.8019
+iter  155  adv loss 0.0077  12358s  NashConv  2p 0.5142  3p 4.8978
+iter  160  adv loss 0.0076  12743s  NashConv  2p 0.4613  3p 3.7756
+iter  165  adv loss 0.0075  13125s  NashConv  2p 0.5263  3p 3.8405
+iter  170  adv loss 0.0075  13503s  NashConv  2p 0.4954  3p 2.5208
+iter  175  adv loss 0.0073  13881s  NashConv  2p 0.5057  3p 4.1607
+iter  180  adv loss 0.0073  14261s  NashConv  2p 0.4975  3p 6.1957
+iter  185  adv loss 0.0072  14639s  NashConv  2p 0.4932  3p 5.6245
+iter  190  adv loss 0.0073  15023s  NashConv  2p 0.4654  3p 3.4072
+iter  195  adv loss 0.0074  15415s  NashConv  2p 0.6271  3p 5.9829
+iter  200  adv loss 0.0074  15809s  NashConv  2p 0.5898  3p 4.6244
+Saved results/leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_shared_seed0.csv
+Saved results/leduc_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_shared_seed0.csv
+Saved results/leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_shared_seed0.policy.weights.h5

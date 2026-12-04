@@ -1,0 +1,47 @@
+ABLATION train caps [2], tokenmlp / nopos, seed 4: 30,179 parameters, 300 traversals per (game, seat), per-seat advantage networks
+iter    5  adv loss 0.0096  169s  NashConv  cap2 1.9078  cap3 2.7830  cap4 3.3145  cap5 4.0594
+iter   10  adv loss 0.0073  321s  NashConv  cap2 0.9295  cap3 1.2590  cap4 1.2499  cap5 1.3018
+iter   15  adv loss 0.0062  479s  NashConv  cap2 0.7908  cap3 1.0005  cap4 1.3217  cap5 1.5492
+iter   20  adv loss 0.0069  639s  NashConv  cap2 0.7072  cap3 1.1432  cap4 1.5034  cap5 1.7295
+iter   25  adv loss 0.0071  798s  NashConv  cap2 0.6393  cap3 0.8006  cap4 0.9072  cap5 1.0195
+iter   30  adv loss 0.0080  966s  NashConv  cap2 0.9726  cap3 1.3584  cap4 1.5443  cap5 1.6580
+iter   35  adv loss 0.0082  1138s  NashConv  cap2 0.4964  cap3 0.7206  cap4 0.8895  cap5 1.0125
+iter   40  adv loss 0.0083  1315s  NashConv  cap2 0.7602  cap3 1.1433  cap4 1.4190  cap5 1.5610
+iter   45  adv loss 0.0080  1490s  NashConv  cap2 0.6564  cap3 1.0348  cap4 1.1334  cap5 1.3209
+iter   50  adv loss 0.0077  1667s  NashConv  cap2 0.5122  cap3 0.7236  cap4 0.7750  cap5 0.8890
+iter   55  adv loss 0.0074  1847s  NashConv  cap2 0.5072  cap3 0.7227  cap4 0.8391  cap5 0.9459
+iter   60  adv loss 0.0072  2023s  NashConv  cap2 0.4866  cap3 0.7983  cap4 0.9517  cap5 1.0920
+iter   65  adv loss 0.0071  2197s  NashConv  cap2 0.5592  cap3 0.7833  cap4 0.9775  cap5 1.1177
+iter   70  adv loss 0.0069  2372s  NashConv  cap2 0.5139  cap3 0.8191  cap4 1.0552  cap5 1.2446
+iter   75  adv loss 0.0069  2552s  NashConv  cap2 0.6131  cap3 0.7702  cap4 0.8941  cap5 0.9830
+iter   80  adv loss 0.0072  2731s  NashConv  cap2 0.6868  cap3 0.7886  cap4 1.0032  cap5 1.1016
+iter   85  adv loss 0.0075  2909s  NashConv  cap2 0.5873  cap3 0.7230  cap4 0.9269  cap5 1.1073
+iter   90  adv loss 0.0073  3087s  NashConv  cap2 0.5492  cap3 0.6623  cap4 0.7588  cap5 0.8278
+iter   95  adv loss 0.0070  3266s  NashConv  cap2 0.4633  cap3 0.7695  cap4 0.9990  cap5 1.0995
+iter  100  adv loss 0.0070  3444s  NashConv  cap2 0.7500  cap3 1.1210  cap4 1.4127  cap5 1.5356
+iter  105  adv loss 0.0069  3623s  NashConv  cap2 0.5512  cap3 0.7805  cap4 0.8810  cap5 0.9077
+iter  110  adv loss 0.0070  3800s  NashConv  cap2 0.4653  cap3 0.5692  cap4 0.6559  cap5 0.7096
+iter  115  adv loss 0.0070  3981s  NashConv  cap2 0.6409  cap3 0.7214  cap4 0.7797  cap5 0.9328
+iter  120  adv loss 0.0070  4160s  NashConv  cap2 0.5803  cap3 0.7907  cap4 0.9008  cap5 1.0161
+iter  125  adv loss 0.0071  4338s  NashConv  cap2 0.5313  cap3 0.7109  cap4 0.7766  cap5 0.8751
+iter  130  adv loss 0.0073  4516s  NashConv  cap2 0.5677  cap3 0.8521  cap4 1.0143  cap5 1.1299
+iter  135  adv loss 0.0072  4698s  NashConv  cap2 0.4381  cap3 0.4554  cap4 0.5075  cap5 0.5484
+iter  140  adv loss 0.0074  4881s  NashConv  cap2 0.4528  cap3 0.5211  cap4 0.5932  cap5 0.6371
+iter  145  adv loss 0.0074  5061s  NashConv  cap2 0.6353  cap3 0.8630  cap4 0.8749  cap5 0.8645
+iter  150  adv loss 0.0075  5233s  NashConv  cap2 0.5915  cap3 0.7507  cap4 0.8343  cap5 0.9212
+iter  155  adv loss 0.0075  5405s  NashConv  cap2 0.6737  cap3 0.7483  cap4 0.9009  cap5 0.9614
+iter  160  adv loss 0.0075  5581s  NashConv  cap2 0.6437  cap3 0.7699  cap4 0.7996  cap5 0.8829
+iter  165  adv loss 0.0074  5755s  NashConv  cap2 0.5032  cap3 0.6290  cap4 0.7239  cap5 0.8346
+iter  170  adv loss 0.0074  5930s  NashConv  cap2 0.4729  cap3 0.5835  cap4 0.6444  cap5 0.6784
+iter  175  adv loss 0.0073  6107s  NashConv  cap2 0.5780  cap3 0.6433  cap4 0.7299  cap5 0.8492
+iter  180  adv loss 0.0073  6283s  NashConv  cap2 0.4808  cap3 0.6015  cap4 0.7406  cap5 0.7762
+iter  185  adv loss 0.0073  6457s  NashConv  cap2 0.6657  cap3 0.7514  cap4 0.7994  cap5 0.8781
+iter  190  adv loss 0.0073  6633s  NashConv  cap2 0.9137  cap3 1.1485  cap4 1.3894  cap5 1.5757
+iter  195  adv loss 0.0073  6809s  NashConv  cap2 0.5860  cap3 0.8792  cap4 1.0944  cap5 1.2218
+iter  200  adv loss 0.0074  6983s  NashConv  cap2 0.6499  cap3 0.8337  cap4 1.1022  cap5 1.2880
+Saved
+  results/ablation_betting/cap2_2p_tokenmlp_nopos_traincap2_seed4.csv
+  results/ablation_betting/cap3_2p_tokenmlp_nopos_traincap2_seed4.csv
+  results/ablation_betting/cap4_2p_tokenmlp_nopos_traincap2_seed4.csv
+  results/ablation_betting/cap5_2p_tokenmlp_nopos_traincap2_seed4.csv
+  results/ablation_betting/cap2_2p_tokenmlp_nopos_traincap2_seed4.policy.weights.h5

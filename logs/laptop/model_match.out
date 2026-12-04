@@ -1,0 +1,92 @@
+
+arm A: 5 transformer agents x 5 token MLP agents, 20000 deals per match, each played from both seats
+  Each agent's own end-of-training check, bb/100 against fixed opponents (it should clearly beat always call):
+    holdem_transformer_armA_seed0    vs random   +85.3   vs always call    +6.1 (± 1.2)   vs always raise    +1.9
+    holdem_transformer_armA_seed1    vs random  +114.7   vs always call    +6.9 (± 1.3)   vs always raise    +5.9
+    holdem_transformer_armA_seed2    vs random   +90.3   vs always call    +4.8 (± 1.2)   vs always raise    +1.6
+    holdem_transformer_armA_seed3    vs random  +115.1   vs always call   +12.6 (± 1.2)   vs always raise   +15.9
+    holdem_transformer_armA_seed4    vs random  +116.5   vs always call    +7.3 (± 1.3)   vs always raise   +17.8
+    holdem_tokenmlp_armA_seed0       vs random   +85.4   vs always call   +16.8 (± 1.2)   vs always raise   +33.2
+    holdem_tokenmlp_armA_seed1       vs random   +91.2   vs always call   +13.3 (± 1.3)   vs always raise   +30.0
+    holdem_tokenmlp_armA_seed2       vs random   +75.9   vs always call   +15.8 (± 1.3)   vs always raise   +33.3
+    holdem_tokenmlp_armA_seed3       vs random   +71.1   vs always call   +14.1 (± 1.3)   vs always raise   +26.0
+    holdem_tokenmlp_armA_seed4       vs random   +75.3   vs always call   +11.7 (± 1.3)   vs always raise   +27.5
+  Matches (bb/100 won by the transformer; ± = deal noise only):
+    transformer seed 0 vs token MLP seed 0:   -11.1 (± 1.2)   12 s
+    transformer seed 0 vs token MLP seed 1:   -10.3 (± 1.3)   11 s
+    transformer seed 0 vs token MLP seed 2:   -11.8 (± 1.2)   11 s
+    transformer seed 0 vs token MLP seed 3:   -10.9 (± 1.3)   10 s
+    transformer seed 0 vs token MLP seed 4:    -8.1 (± 1.3)   11 s
+    transformer seed 1 vs token MLP seed 0:   -13.1 (± 1.4)   12 s
+    transformer seed 1 vs token MLP seed 1:   -12.0 (± 1.4)   12 s
+    transformer seed 1 vs token MLP seed 2:   -13.6 (± 1.4)   11 s
+    transformer seed 1 vs token MLP seed 3:   -12.7 (± 1.5)   11 s
+    transformer seed 1 vs token MLP seed 4:   -10.4 (± 1.5)   12 s
+    transformer seed 2 vs token MLP seed 0:   -12.0 (± 1.3)   12 s
+    transformer seed 2 vs token MLP seed 1:   -10.8 (± 1.4)   12 s
+    transformer seed 2 vs token MLP seed 2:   -12.3 (± 1.3)   12 s
+    transformer seed 2 vs token MLP seed 3:   -11.2 (± 1.4)   11 s
+    transformer seed 2 vs token MLP seed 4:    -9.0 (± 1.4)   12 s
+    transformer seed 3 vs token MLP seed 0:    -7.7 (± 1.4)   13 s
+    transformer seed 3 vs token MLP seed 1:    -7.4 (± 1.5)   13 s
+    transformer seed 3 vs token MLP seed 2:    -9.4 (± 1.5)   12 s
+    transformer seed 3 vs token MLP seed 3:    -9.4 (± 1.5)   11 s
+    transformer seed 3 vs token MLP seed 4:    -5.6 (± 1.5)   12 s
+    transformer seed 4 vs token MLP seed 0:   -11.5 (± 1.4)   12 s
+    transformer seed 4 vs token MLP seed 1:   -10.3 (± 1.5)   12 s
+    transformer seed 4 vs token MLP seed 2:   -13.2 (± 1.5)   11 s
+    transformer seed 4 vs token MLP seed 3:   -12.4 (± 1.5)   11 s
+    transformer seed 4 vs token MLP seed 4:    -8.9 (± 1.5)   11 s
+
+  arm A: the transformer wins -10.6 bb/100 from the token MLP, averaged over 25 matches
+    ± 1.0 standard error across training seeds, t = -10.90, df = 4, two-sided p = 0.000
+    the transformer won 0 of the 25 matches
+    each transformer, averaged over the token MLPs: seed 0 -10.4, seed 1 -12.3, seed 2 -11.1, seed 3 -7.9, seed 4 -11.3
+    each token MLP, averaged over the transformers (transformer's winnings): seed 0 -11.1, seed 1 -10.2, seed 2 -12.1, seed 3 -11.3, seed 4 -8.4
+  Saved results/diag_holdem/model_match/transformer_vs_tokenmlp_armA_5x5_20000deals.json / .csv
+
+arm B: 5 transformer agents x 5 token MLP agents, 20000 deals per match, each played from both seats
+  Each agent's own end-of-training check, bb/100 against fixed opponents (it should clearly beat always call):
+    holdem_transformer_armB_seed0    vs random   +78.3   vs always call    +3.2 (± 1.2)   vs always raise    +8.2
+    holdem_transformer_armB_seed1    vs random   +82.4   vs always call    +8.4 (± 1.2)   vs always raise   +19.5
+    holdem_transformer_armB_seed2    vs random   +73.3   vs always call    +6.0 (± 1.2)   vs always raise   +11.5
+    holdem_transformer_armB_seed3    vs random   +87.2   vs always call    +5.4 (± 1.3)   vs always raise   +10.5
+    holdem_transformer_armB_seed4    vs random   +83.9   vs always call    +1.3 (± 1.4)   vs always raise    +5.9
+    holdem_tokenmlp_armB_seed0       vs random   +99.6   vs always call   +17.4 (± 1.3)   vs always raise    +9.1
+    holdem_tokenmlp_armB_seed1       vs random   +66.0   vs always call   +15.3 (± 1.2)   vs always raise    +9.2
+    holdem_tokenmlp_armB_seed2       vs random   +91.2   vs always call   +19.0 (± 1.2)   vs always raise   +26.9
+    holdem_tokenmlp_armB_seed3       vs random   +71.8   vs always call   +15.5 (± 1.3)   vs always raise   +13.1
+    holdem_tokenmlp_armB_seed4       vs random   +87.0   vs always call   +17.9 (± 1.3)   vs always raise   +19.6
+  Matches (bb/100 won by the transformer; ± = deal noise only):
+    transformer seed 0 vs token MLP seed 0:    -9.7 (± 1.4)   12 s
+    transformer seed 0 vs token MLP seed 1:    -5.5 (± 1.2)   11 s
+    transformer seed 0 vs token MLP seed 2:   -12.7 (± 1.3)   13 s
+    transformer seed 0 vs token MLP seed 3:    -7.5 (± 1.3)   11 s
+    transformer seed 0 vs token MLP seed 4:   -11.7 (± 1.4)   12 s
+    transformer seed 1 vs token MLP seed 0:    -3.9 (± 1.4)   13 s
+    transformer seed 1 vs token MLP seed 1:    -1.2 (± 1.2)   12 s
+    transformer seed 1 vs token MLP seed 2:    -8.7 (± 1.2)   13 s
+    transformer seed 1 vs token MLP seed 3:    -2.6 (± 1.4)   11 s
+    transformer seed 1 vs token MLP seed 4:    -6.8 (± 1.4)   12 s
+    transformer seed 2 vs token MLP seed 0:   -10.5 (± 1.4)   13 s
+    transformer seed 2 vs token MLP seed 1:    -5.5 (± 1.1)   12 s
+    transformer seed 2 vs token MLP seed 2:   -12.0 (± 1.2)   12 s
+    transformer seed 2 vs token MLP seed 3:    -6.4 (± 1.4)   11 s
+    transformer seed 2 vs token MLP seed 4:   -11.9 (± 1.4)   12 s
+    transformer seed 3 vs token MLP seed 0:    -7.6 (± 1.4)   12 s
+    transformer seed 3 vs token MLP seed 1:    -4.6 (± 1.2)   11 s
+    transformer seed 3 vs token MLP seed 2:   -11.5 (± 1.2)   12 s
+    transformer seed 3 vs token MLP seed 3:    -6.3 (± 1.3)   11 s
+    transformer seed 3 vs token MLP seed 4:   -10.3 (± 1.4)   12 s
+    transformer seed 4 vs token MLP seed 0:   -12.6 (± 1.6)   11 s
+    transformer seed 4 vs token MLP seed 1:    -8.5 (± 1.4)   10 s
+    transformer seed 4 vs token MLP seed 2:   -14.3 (± 1.6)   11 s
+    transformer seed 4 vs token MLP seed 3:   -10.1 (± 1.5)   10 s
+    transformer seed 4 vs token MLP seed 4:   -14.5 (± 1.6)   11 s
+
+  arm B: the transformer wins -8.7 bb/100 from the token MLP, averaged over 25 matches
+    ± 1.8 standard error across training seeds, t = -4.94, df = 4, two-sided p = 0.008
+    the transformer won 0 of the 25 matches
+    each transformer, averaged over the token MLPs: seed 0 -9.4, seed 1 -4.6, seed 2 -9.2, seed 3 -8.1, seed 4 -12.0
+    each token MLP, averaged over the transformers (transformer's winnings): seed 0 -8.8, seed 1 -5.1, seed 2 -11.8, seed 3 -6.6, seed 4 -11.0
+  Saved results/diag_holdem/model_match/transformer_vs_tokenmlp_armB_5x5_20000deals.json / .csv

@@ -1,0 +1,52 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795325280.046661 2265228 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795325280.119487 2265228 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795325283.489731 2265228 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1795325285.380647 2265228 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+kuhn_poker, train on [2, 4] players, zero-shot on [3], flatmlp (shared) (31,674 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0103  128s  NashConv  2p 0.1815  4p 0.4567  3p 0.2664
+iter   10  adv loss 0.0097  253s  NashConv  2p 0.1529  4p 0.2350  3p 0.3222
+iter   15  adv loss 0.0103  379s  NashConv  2p 0.2167  4p 0.2846  3p 0.3201
+iter   20  adv loss 0.0098  504s  NashConv  2p 0.1930  4p 0.3524  3p 0.5259
+iter   25  adv loss 0.0102  633s  NashConv  2p 0.1543  4p 0.5239  3p 0.4238
+iter   30  adv loss 0.0104  762s  NashConv  2p 0.1822  4p 0.4422  3p 0.3380
+iter   35  adv loss 0.0101  890s  NashConv  2p 0.2148  4p 0.3266  3p 0.4023
+iter   40  adv loss 0.0097  1019s  NashConv  2p 0.1767  4p 0.3036  3p 0.4584
+iter   45  adv loss 0.0101  1152s  NashConv  2p 0.1598  4p 0.3187  3p 0.4696
+iter   50  adv loss 0.0105  1280s  NashConv  2p 0.3049  4p 0.7891  3p 0.6339
+iter   55  adv loss 0.0102  1403s  NashConv  2p 0.1999  4p 0.4703  3p 0.5507
+iter   60  adv loss 0.0100  1557s  NashConv  2p 0.1639  4p 0.5570  3p 0.4698
+iter   65  adv loss 0.0101  1714s  NashConv  2p 0.1691  4p 0.3214  3p 0.3959
+iter   70  adv loss 0.0106  1855s  NashConv  2p 0.1683  4p 0.2794  3p 0.3953
+iter   75  adv loss 0.0107  2023s  NashConv  2p 0.2221  4p 1.0175  3p 0.6492
+iter   80  adv loss 0.0107  2182s  NashConv  2p 0.1564  4p 0.5654  3p 0.4684
+iter   85  adv loss 0.0104  2346s  NashConv  2p 0.1601  4p 0.4643  3p 0.5001
+iter   90  adv loss 0.0102  2540s  NashConv  2p 0.1854  4p 0.5369  3p 0.4377
+iter   95  adv loss 0.0104  2731s  NashConv  2p 0.1919  4p 0.3154  3p 0.3887
+iter  100  adv loss 0.0105  2915s  NashConv  2p 0.1549  4p 0.3517  3p 0.3767
+iter  105  adv loss 0.0109  3121s  NashConv  2p 0.3713  4p 0.9903  3p 0.6203
+iter  110  adv loss 0.0108  3336s  NashConv  2p 0.1755  4p 0.2642  3p 0.4281
+iter  115  adv loss 0.0108  3556s  NashConv  2p 0.1989  4p 0.2997  3p 0.3782
+iter  120  adv loss 0.0106  3774s  NashConv  2p 0.2014  4p 0.3364  3p 0.4121
+iter  125  adv loss 0.0106  3977s  NashConv  2p 0.2311  4p 0.3121  3p 0.5118
+iter  130  adv loss 0.0106  4193s  NashConv  2p 0.1848  4p 0.3226  3p 0.4163
+iter  135  adv loss 0.0105  4422s  NashConv  2p 0.2822  4p 1.0064  3p 0.7701
+iter  140  adv loss 0.0105  4657s  NashConv  2p 0.2639  4p 0.7944  3p 0.7250
+iter  145  adv loss 0.0107  4853s  NashConv  2p 0.2549  4p 0.6192  3p 0.4723
+iter  150  adv loss 0.0111  5059s  NashConv  2p 0.1688  4p 0.6501  3p 0.4990
+iter  155  adv loss 0.0113  5264s  NashConv  2p 0.1623  4p 0.2774  3p 0.3218
+iter  160  adv loss 0.0112  5447s  NashConv  2p 0.1765  4p 0.5677  3p 0.4848
+iter  165  adv loss 0.0113  5697s  NashConv  2p 0.1731  4p 0.4105  3p 0.4030
+iter  170  adv loss 0.0113  5936s  NashConv  2p 0.2151  4p 0.6014  3p 0.4294
+iter  175  adv loss 0.0112  6171s  NashConv  2p 0.1560  4p 0.4960  3p 0.3129
+iter  180  adv loss 0.0111  6403s  NashConv  2p 0.1687  4p 0.5005  3p 0.4376
+iter  185  adv loss 0.0110  6627s  NashConv  2p 0.1588  4p 0.2238  3p 0.3591
+iter  190  adv loss 0.0110  6797s  NashConv  2p 0.1855  4p 0.3956  3p 0.4046
+iter  195  adv loss 0.0112  6997s  NashConv  2p 0.2028  4p 0.2832  3p 0.3519
+iter  200  adv loss 0.0111  7191s  NashConv  2p 0.1726  4p 0.3065  3p 0.4049
+Saved results/kuhn_poker_2p_flatmlp_tokensrelative_train_steps1000_lr0.003_train2-4p_seed1.csv
+Saved results/kuhn_poker_4p_flatmlp_tokensrelative_train_steps1000_lr0.003_train2-4p_seed1.csv
+Saved results/kuhn_poker_3p_flatmlp_tokensrelative_train_steps1000_lr0.003_train2-4p_seed1.csv
+Saved results/kuhn_poker_2p_flatmlp_tokensrelative_train_steps1000_lr0.003_train2-4p_seed1.policy.weights.h5

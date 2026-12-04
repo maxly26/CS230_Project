@@ -1,0 +1,21 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795700339.254132 1444139 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795700339.325950 1444139 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795700343.259677 1444139 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1795700346.847807 1444139 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+t=100: done in 1168s
+t=150: done in 1149s
+t=160: done in 1150s
+t=170: done in 1164s
+t=180: done in 1169s
+t=190: done in 1152s
+t=200: done in 1172s
+t=210: done in 1147s
+t=220: done in 1131s
+t=230: done in 1153s
+t=250: done in 1138s
+t=270: done in 1153s
+t=300: done in 1157s
+Saved results/diag_wager/leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_train2-4p_seed2_diagnosis.csv

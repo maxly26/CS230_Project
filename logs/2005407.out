@@ -1,0 +1,19 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795331504.369203 2567391 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1795331516.592190 2567391 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [2] players, transformer (30,627 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0099  252s  NashConv  2p 1.9680
+iter   10  adv loss 0.0087  508s  NashConv  2p 1.5686
+iter   15  adv loss 0.0074  786s  NashConv  2p 1.0786
+iter   20  adv loss 0.0084  1062s  NashConv  2p 1.2438
+iter   25  adv loss 0.0078  1340s  NashConv  2p 0.9821
+iter   30  adv loss 0.0071  1613s  NashConv  2p 0.8193
+iter   35  adv loss 0.0066  1853s  NashConv  2p 0.8962
+iter   40  adv loss 0.0063  2092s  NashConv  2p 0.9319
+iter   45  adv loss 0.0070  2334s  NashConv  2p 0.8588
+iter   50  adv loss 0.0070  2575s  NashConv  2p 0.7732
+iter   55  adv loss 0.0072  2819s  NashConv  2p 0.7085
+iter   60  adv loss 0.0075  3064s  NashConv  2p 0.6438
+Saved results/tune_mix_uniform/leduc_poker_2p_transformer_train_steps1000_lr0.0003_mix-uniform_seed0.csv
+Saved results/tune_mix_uniform/leduc_poker_2p_transformer_train_steps1000_lr0.0003_mix-uniform_seed0.policy.weights.h5

@@ -1,0 +1,46 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795220578.730439  150042 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1795220583.129222  150042 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+kuhn_poker, train on [3] players, mlp (35,586 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0089  71s  NashConv  3p 0.3470
+iter   10  adv loss 0.0095  143s  NashConv  3p 0.1175
+iter   15  adv loss 0.0110  216s  NashConv  3p 0.1263
+iter   20  adv loss 0.0100  291s  NashConv  3p 0.0961
+iter   25  adv loss 0.0098  366s  NashConv  3p 0.0761
+iter   30  adv loss 0.0100  443s  NashConv  3p 0.0620
+iter   35  adv loss 0.0102  522s  NashConv  3p 0.0603
+iter   40  adv loss 0.0103  599s  NashConv  3p 0.0659
+iter   45  adv loss 0.0105  680s  NashConv  3p 0.0891
+iter   50  adv loss 0.0101  757s  NashConv  3p 0.0444
+iter   55  adv loss 0.0098  836s  NashConv  3p 0.0789
+iter   60  adv loss 0.0101  915s  NashConv  3p 0.0464
+iter   65  adv loss 0.0104  999s  NashConv  3p 0.0387
+iter   70  adv loss 0.0109  1081s  NashConv  3p 0.0435
+iter   75  adv loss 0.0109  1163s  NashConv  3p 0.0747
+iter   80  adv loss 0.0106  1246s  NashConv  3p 0.0385
+iter   85  adv loss 0.0106  1329s  NashConv  3p 0.0704
+iter   90  adv loss 0.0108  1412s  NashConv  3p 0.0756
+iter   95  adv loss 0.0110  1501s  NashConv  3p 0.0589
+iter  100  adv loss 0.0109  1586s  NashConv  3p 0.0509
+iter  105  adv loss 0.0107  1670s  NashConv  3p 0.0430
+iter  110  adv loss 0.0104  1756s  NashConv  3p 0.0361
+iter  115  adv loss 0.0103  1849s  NashConv  3p 0.0561
+iter  120  adv loss 0.0104  1937s  NashConv  3p 0.0730
+iter  125  adv loss 0.0103  2022s  NashConv  3p 0.0612
+iter  130  adv loss 0.0105  2109s  NashConv  3p 0.0507
+iter  135  adv loss 0.0107  2202s  NashConv  3p 0.0599
+iter  140  adv loss 0.0111  2290s  NashConv  3p 0.0455
+iter  145  adv loss 0.0110  2376s  NashConv  3p 0.0492
+iter  150  adv loss 0.0110  2462s  NashConv  3p 0.0703
+iter  155  adv loss 0.0110  2549s  NashConv  3p 0.0572
+iter  160  adv loss 0.0108  2635s  NashConv  3p 0.0392
+iter  165  adv loss 0.0107  2733s  NashConv  3p 0.0467
+iter  170  adv loss 0.0106  2824s  NashConv  3p 0.0452
+iter  175  adv loss 0.0106  2915s  NashConv  3p 0.0626
+iter  180  adv loss 0.0106  3006s  NashConv  3p 0.0846
+iter  185  adv loss 0.0105  3097s  NashConv  3p 0.0577
+iter  190  adv loss 0.0105  3189s  NashConv  3p 0.0487
+iter  195  adv loss 0.0106  3289s  NashConv  3p 0.0798
+iter  200  adv loss 0.0109  3384s  NashConv  3p 0.0804
+Saved results/kuhn_poker_3p_mlp_train_steps1000_seed3.csv

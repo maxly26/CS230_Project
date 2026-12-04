@@ -1,0 +1,1885 @@
+{
+  "name": "holdem_transformer_armA_seed4",
+  "label": "FEASIBILITY CHECK (pilot, 1 seed): not a scientific result",
+  "game": "universal_poker(betting=limit,numPlayers=2,numRounds=4,blind=10 5,firstPlayer=2 1 1 1,numSuits=4,numRanks=13,numHoleCards=2,numBoardCards=0 3 1 1,raiseSize=10 10 20 20,maxRaises=3 4 4 4,bettingAbstraction=fcpa)",
+  "arm": "A",
+  "wager_features": false,
+  "model": "transformer",
+  "settings": {
+    "model": "transformer",
+    "arm": "A",
+    "seed": 4,
+    "iterations": 200,
+    "traversals": 300,
+    "train_steps": 1000,
+    "batch_size": 512,
+    "lr": 0.003,
+    "warmup": 20,
+    "d_model": 32,
+    "layers": 2,
+    "memory_size": 1000000,
+    "eval_deals": 20000,
+    "eval_seed": 12345,
+    "out_dir": "results/diag_holdem/full",
+    "reference": false
+  },
+  "input_shape": [
+    32,
+    12
+  ],
+  "num_params": 29923,
+  "nash_conv": "disabled",
+  "timing": {
+    "traversal_s": 27299.461709076022,
+    "adv_train_s": 36901.68307159201,
+    "policy_train_s": 98.33911053799966,
+    "eval_s": 35.81787814299605,
+    "train_wall_s": 64299.502585295006,
+    "nodes": 28302736,
+    "us_per_node": 964.5520386819148,
+    "adv_trainings": 400,
+    "s_per_adv_training": 92.25420767898002,
+    "eval_hands": 120000
+  },
+  "peak_rss_mb": 5075.94921875,
+  "reload_max_abs_diff": 0.0,
+  "evaluation": {
+    "random": {
+      "bb_per_100": 116.52625,
+      "se": 1.966199128394044,
+      "as_big_blind": 115.71000000000001,
+      "as_small_blind": 117.3425,
+      "hands": 40000
+    },
+    "always_call": {
+      "bb_per_100": 7.34125,
+      "se": 1.2548224352031125,
+      "as_big_blind": 8.415000000000001,
+      "as_small_blind": 6.267500000000001,
+      "hands": 40000
+    },
+    "always_raise": {
+      "bb_per_100": 17.80375,
+      "se": 3.733037424834854,
+      "as_big_blind": 15.024999999999999,
+      "as_small_blind": 20.5825,
+      "hands": 40000
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "traversal_s": 49.32460627300003,
+      "adv_train_s": 210.112614587,
+      "adv_loss": 0.010829120641574264,
+      "nodes": 98377,
+      "adv_memory": 20074,
+      "strategy_memory": 29831
+    },
+    {
+      "iteration": 2,
+      "traversal_s": 85.99890856499991,
+      "adv_train_s": 185.7676863740001,
+      "adv_loss": 0.016648346092551947,
+      "nodes": 73044,
+      "adv_memory": 35634,
+      "strategy_memory": 50811
+    },
+    {
+      "iteration": 3,
+      "traversal_s": 262.1292206679999,
+      "adv_train_s": 205.81185695600004,
+      "adv_loss": 0.02461296785622835,
+      "nodes": 216891,
+      "adv_memory": 87936,
+      "strategy_memory": 111201
+    },
+    {
+      "iteration": 4,
+      "traversal_s": 251.83224970200013,
+      "adv_train_s": 203.9121527069999,
+      "adv_loss": 0.02380297053605318,
+      "nodes": 200363,
+      "adv_memory": 136167,
+      "strategy_memory": 166886
+    },
+    {
+      "iteration": 5,
+      "traversal_s": 435.1162933129997,
+      "adv_train_s": 209.94427189700014,
+      "adv_loss": 0.025313046760857105,
+      "nodes": 327238,
+      "adv_memory": 215820,
+      "strategy_memory": 257486
+    },
+    {
+      "iteration": 6,
+      "traversal_s": 305.7931588629998,
+      "adv_train_s": 207.26835432400014,
+      "adv_loss": 0.022746820002794266,
+      "nodes": 237401,
+      "adv_memory": 267970,
+      "strategy_memory": 326695
+    },
+    {
+      "iteration": 7,
+      "traversal_s": 79.32092768999973,
+      "adv_train_s": 201.13964643100007,
+      "adv_loss": 0.020541831851005554,
+      "nodes": 66310,
+      "adv_memory": 281729,
+      "strategy_memory": 347170
+    },
+    {
+      "iteration": 8,
+      "traversal_s": 36.615281839999625,
+      "adv_train_s": 213.81839360200047,
+      "adv_loss": 0.017938286066055298,
+      "nodes": 32059,
+      "adv_memory": 287536,
+      "strategy_memory": 357447
+    },
+    {
+      "iteration": 9,
+      "traversal_s": 285.40403268299997,
+      "adv_train_s": 209.8866790500001,
+      "adv_loss": 0.01755164936184883,
+      "nodes": 205262,
+      "adv_memory": 334281,
+      "strategy_memory": 416367
+    },
+    {
+      "iteration": 10,
+      "traversal_s": 133.07817374800015,
+      "adv_train_s": 206.0249028739995,
+      "adv_loss": 0.016530297696590424,
+      "nodes": 106808,
+      "adv_memory": 355753,
+      "strategy_memory": 448952
+    },
+    {
+      "iteration": 11,
+      "traversal_s": 272.3069289169998,
+      "adv_train_s": 213.044562649,
+      "adv_loss": 0.016672379802912474,
+      "nodes": 202910,
+      "adv_memory": 396894,
+      "strategy_memory": 510365
+    },
+    {
+      "iteration": 12,
+      "traversal_s": 236.19588101099998,
+      "adv_train_s": 214.26392543099973,
+      "adv_loss": 0.01717881392687559,
+      "nodes": 163933,
+      "adv_memory": 435566,
+      "strategy_memory": 558598
+    },
+    {
+      "iteration": 13,
+      "traversal_s": 92.57247634400028,
+      "adv_train_s": 198.2618796810002,
+      "adv_loss": 0.015673473477363586,
+      "nodes": 73628,
+      "adv_memory": 450650,
+      "strategy_memory": 582777
+    },
+    {
+      "iteration": 14,
+      "traversal_s": 220.98004181099986,
+      "adv_train_s": 206.2762608510002,
+      "adv_loss": 0.01562601700425148,
+      "nodes": 154409,
+      "adv_memory": 487814,
+      "strategy_memory": 626726
+    },
+    {
+      "iteration": 15,
+      "traversal_s": 185.82348830400042,
+      "adv_train_s": 206.35765032200015,
+      "adv_loss": 0.015423986129462719,
+      "nodes": 147485,
+      "adv_memory": 520704,
+      "strategy_memory": 670067
+    },
+    {
+      "iteration": 16,
+      "traversal_s": 353.89638174799893,
+      "adv_train_s": 210.62012810800024,
+      "adv_loss": 0.01593387871980667,
+      "nodes": 221003,
+      "adv_memory": 573387,
+      "strategy_memory": 732988
+    },
+    {
+      "iteration": 17,
+      "traversal_s": 393.97526543599906,
+      "adv_train_s": 201.1796206910003,
+      "adv_loss": 0.01648595742881298,
+      "nodes": 268131,
+      "adv_memory": 633970,
+      "strategy_memory": 810652
+    },
+    {
+      "iteration": 18,
+      "traversal_s": 117.74779243400008,
+      "adv_train_s": 207.15619240500018,
+      "adv_loss": 0.015936406329274178,
+      "nodes": 78946,
+      "adv_memory": 650401,
+      "strategy_memory": 836311
+    },
+    {
+      "iteration": 19,
+      "traversal_s": 491.3698772150001,
+      "adv_train_s": 215.0656478640003,
+      "adv_loss": 0.01868500467389822,
+      "nodes": 349453,
+      "adv_memory": 738607,
+      "strategy_memory": 931451
+    },
+    {
+      "iteration": 20,
+      "traversal_s": 485.05451044700067,
+      "adv_train_s": 217.76464679800074,
+      "adv_loss": 0.019450011663138866,
+      "nodes": 333224,
+      "adv_memory": 816591,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 21,
+      "traversal_s": 222.75062098600029,
+      "adv_train_s": 216.35072773400134,
+      "adv_loss": 0.019014768302440643,
+      "nodes": 159177,
+      "adv_memory": 846922,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 22,
+      "traversal_s": 273.00391075900006,
+      "adv_train_s": 218.25462735700057,
+      "adv_loss": 0.01942409109324217,
+      "nodes": 175562,
+      "adv_memory": 889017,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 23,
+      "traversal_s": 180.14041678300055,
+      "adv_train_s": 267.1352694219986,
+      "adv_loss": 0.018952861428260803,
+      "nodes": 126654,
+      "adv_memory": 919227,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 24,
+      "traversal_s": 362.49596645699967,
+      "adv_train_s": 223.18461398,
+      "adv_loss": 0.018517295829951763,
+      "nodes": 250308,
+      "adv_memory": 975457,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 25,
+      "traversal_s": 161.70884689299965,
+      "adv_train_s": 262.6640029850005,
+      "adv_loss": 0.01794196479022503,
+      "nodes": 109561,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 26,
+      "traversal_s": 477.5550496920023,
+      "adv_train_s": 216.8285196179986,
+      "adv_loss": 0.01828053407371044,
+      "nodes": 337111,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 27,
+      "traversal_s": 379.8030034070016,
+      "adv_train_s": 210.7791970299986,
+      "adv_loss": 0.01862356811761856,
+      "nodes": 262131,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 28,
+      "traversal_s": 243.9168446549993,
+      "adv_train_s": 220.37223035399984,
+      "adv_loss": 0.018759606406092644,
+      "nodes": 173716,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 29,
+      "traversal_s": 160.59356052799922,
+      "adv_train_s": 218.08809984100117,
+      "adv_loss": 0.018457750789821148,
+      "nodes": 123748,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 30,
+      "traversal_s": 89.62221643600242,
+      "adv_train_s": 223.88590537799791,
+      "adv_loss": 0.018032634630799294,
+      "nodes": 68705,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 31,
+      "traversal_s": 215.78896313100086,
+      "adv_train_s": 257.70947795400025,
+      "adv_loss": 0.017858649604022503,
+      "nodes": 166884,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 32,
+      "traversal_s": 81.3223517259994,
+      "adv_train_s": 225.91610288800075,
+      "adv_loss": 0.017541734501719475,
+      "nodes": 59272,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 33,
+      "traversal_s": 120.01631081399864,
+      "adv_train_s": 255.6148824970005,
+      "adv_loss": 0.016947577707469463,
+      "nodes": 97932,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 34,
+      "traversal_s": 189.57055089399728,
+      "adv_train_s": 215.3171210210021,
+      "adv_loss": 0.01651279255747795,
+      "nodes": 130582,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 35,
+      "traversal_s": 191.11850065199906,
+      "adv_train_s": 223.82134593299998,
+      "adv_loss": 0.016150115057826042,
+      "nodes": 141040,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 36,
+      "traversal_s": 165.01020628999686,
+      "adv_train_s": 226.84945904300184,
+      "adv_loss": 0.015931603498756886,
+      "nodes": 118959,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 37,
+      "traversal_s": 234.23739694600044,
+      "adv_train_s": 262.93909364700085,
+      "adv_loss": 0.015875705517828465,
+      "nodes": 170275,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 38,
+      "traversal_s": 245.7852215569983,
+      "adv_train_s": 217.7997740840001,
+      "adv_loss": 0.015612661372870207,
+      "nodes": 158986,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 39,
+      "traversal_s": 137.96999716200298,
+      "adv_train_s": 228.28299412299748,
+      "adv_loss": 0.015287745743989944,
+      "nodes": 109140,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 40,
+      "traversal_s": 228.852801989,
+      "adv_train_s": 216.55578300699926,
+      "adv_loss": 0.015377211850136518,
+      "nodes": 152874,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 41,
+      "traversal_s": 228.50842984200426,
+      "adv_train_s": 225.0720820079987,
+      "adv_loss": 0.015150590799748898,
+      "nodes": 168499,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 42,
+      "traversal_s": 461.6624167410009,
+      "adv_train_s": 223.71071470300012,
+      "adv_loss": 0.015693478286266327,
+      "nodes": 305349,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 43,
+      "traversal_s": 298.32732841800316,
+      "adv_train_s": 220.55690427699665,
+      "adv_loss": 0.01596709992736578,
+      "nodes": 228054,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 44,
+      "traversal_s": 149.1942760630045,
+      "adv_train_s": 217.82008494699767,
+      "adv_loss": 0.01582528091967106,
+      "nodes": 92774,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 45,
+      "traversal_s": 286.8526231219985,
+      "adv_train_s": 218.33053465100238,
+      "adv_loss": 0.016015517059713602,
+      "nodes": 204241,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 46,
+      "traversal_s": 210.14882101600233,
+      "adv_train_s": 228.9595974570002,
+      "adv_loss": 0.016105592250823975,
+      "nodes": 141957,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 47,
+      "traversal_s": 80.17670621800062,
+      "adv_train_s": 211.16464576499857,
+      "adv_loss": 0.015649162232875824,
+      "nodes": 65285,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 48,
+      "traversal_s": 126.12205171299865,
+      "adv_train_s": 216.70697037200443,
+      "adv_loss": 0.015423587057739496,
+      "nodes": 91713,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 49,
+      "traversal_s": 99.62277969199931,
+      "adv_train_s": 212.99677983400034,
+      "adv_loss": 0.015194028615951538,
+      "nodes": 65933,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 50,
+      "traversal_s": 83.56752967099601,
+      "adv_train_s": 230.94784148900362,
+      "adv_loss": 0.014702241402119398,
+      "nodes": 70848,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 51,
+      "traversal_s": 155.13611606199993,
+      "adv_train_s": 211.42521362000116,
+      "adv_loss": 0.014561912044882774,
+      "nodes": 120572,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 52,
+      "traversal_s": 114.7327917710063,
+      "adv_train_s": 214.28860048299612,
+      "adv_loss": 0.014311846811324358,
+      "nodes": 75584,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 53,
+      "traversal_s": 288.11731791000057,
+      "adv_train_s": 206.78199785499964,
+      "adv_loss": 0.014454929158091545,
+      "nodes": 209253,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 54,
+      "traversal_s": 270.52800354099963,
+      "adv_train_s": 220.5868772670001,
+      "adv_loss": 0.0146382343955338,
+      "nodes": 184836,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 55,
+      "traversal_s": 306.2887831900007,
+      "adv_train_s": 214.31995484399886,
+      "adv_loss": 0.014596814289689064,
+      "nodes": 211565,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 56,
+      "traversal_s": 278.1649027800013,
+      "adv_train_s": 226.14285951700003,
+      "adv_loss": 0.014484795276075602,
+      "nodes": 179302,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 57,
+      "traversal_s": 207.10515294400466,
+      "adv_train_s": 211.55754056099613,
+      "adv_loss": 0.014335442334413528,
+      "nodes": 138608,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 58,
+      "traversal_s": 139.4207237419978,
+      "adv_train_s": 221.89664479000203,
+      "adv_loss": 0.014020851347595453,
+      "nodes": 93160,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 59,
+      "traversal_s": 122.55459837699891,
+      "adv_train_s": 220.7206539860017,
+      "adv_loss": 0.01389704504981637,
+      "nodes": 91734,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 60,
+      "traversal_s": 332.1528386350037,
+      "adv_train_s": 214.3637646889947,
+      "adv_loss": 0.013822277076542377,
+      "nodes": 192777,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 61,
+      "traversal_s": 115.86130383899581,
+      "adv_train_s": 219.42624446200352,
+      "adv_loss": 0.013629988767206669,
+      "nodes": 80099,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 62,
+      "traversal_s": 133.72463448499911,
+      "adv_train_s": 220.6660902650001,
+      "adv_loss": 0.013348934706300497,
+      "nodes": 97930,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 63,
+      "traversal_s": 66.1642727000035,
+      "adv_train_s": 211.3312557839963,
+      "adv_loss": 0.013178497552871704,
+      "nodes": 57113,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 64,
+      "traversal_s": 130.51770766200207,
+      "adv_train_s": 211.8094347490005,
+      "adv_loss": 0.01300102612003684,
+      "nodes": 98651,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 65,
+      "traversal_s": 154.0570004550027,
+      "adv_train_s": 225.7645905979989,
+      "adv_loss": 0.012767036445438862,
+      "nodes": 111704,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 66,
+      "traversal_s": 274.1187840009952,
+      "adv_train_s": 263.4225851450028,
+      "adv_loss": 0.012648837640881538,
+      "nodes": 183084,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 67,
+      "traversal_s": 252.04874741499953,
+      "adv_train_s": 223.51197378399957,
+      "adv_loss": 0.012756983749568462,
+      "nodes": 175011,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 68,
+      "traversal_s": 119.43965977300104,
+      "adv_train_s": 262.1466782889984,
+      "adv_loss": 0.012637789826840162,
+      "nodes": 79989,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 69,
+      "traversal_s": 172.6394927479996,
+      "adv_train_s": 223.45177445700028,
+      "adv_loss": 0.012371966615319252,
+      "nodes": 111838,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 70,
+      "traversal_s": 381.7713810990026,
+      "adv_train_s": 205.41415859199697,
+      "adv_loss": 0.01248262356966734,
+      "nodes": 254329,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 71,
+      "traversal_s": 178.09132569199937,
+      "adv_train_s": 206.68497826699968,
+      "adv_loss": 0.012535817921161652,
+      "nodes": 155016,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 72,
+      "traversal_s": 259.2341613899989,
+      "adv_train_s": 202.56963560299846,
+      "adv_loss": 0.012774103786796331,
+      "nodes": 190920,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 73,
+      "traversal_s": 148.97950859799676,
+      "adv_train_s": 191.7137607120021,
+      "adv_loss": 0.01275718118995428,
+      "nodes": 137191,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 74,
+      "traversal_s": 131.22112980300153,
+      "adv_train_s": 182.80068523199952,
+      "adv_loss": 0.012760546058416367,
+      "nodes": 118048,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 75,
+      "traversal_s": 36.222439619996294,
+      "adv_train_s": 181.00076959900252,
+      "adv_loss": 0.012571586761623621,
+      "nodes": 49608,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 76,
+      "traversal_s": 67.17909970799701,
+      "adv_train_s": 164.34174096000243,
+      "adv_loss": 0.012412172742187977,
+      "nodes": 91349,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 77,
+      "traversal_s": 186.02900182599842,
+      "adv_train_s": 159.25503194700286,
+      "adv_loss": 0.012525455094873905,
+      "nodes": 244076,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 78,
+      "traversal_s": 92.07182961000217,
+      "adv_train_s": 161.46201079800085,
+      "adv_loss": 0.0125314318574965,
+      "nodes": 117942,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 79,
+      "traversal_s": 58.50468341199303,
+      "adv_train_s": 162.5105957360065,
+      "adv_loss": 0.012311301659792662,
+      "nodes": 80405,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 80,
+      "traversal_s": 101.07605779799633,
+      "adv_train_s": 156.5254836880049,
+      "adv_loss": 0.012325405143201351,
+      "nodes": 152207,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 81,
+      "traversal_s": 94.07934282899805,
+      "adv_train_s": 163.41489483100304,
+      "adv_loss": 0.012422056403011084,
+      "nodes": 148659,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 82,
+      "traversal_s": 240.7691961160017,
+      "adv_train_s": 162.993193839,
+      "adv_loss": 0.012996476609259844,
+      "nodes": 362875,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 83,
+      "traversal_s": 190.0673562380034,
+      "adv_train_s": 173.16460001799715,
+      "adv_loss": 0.01330502750352025,
+      "nodes": 273177,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 84,
+      "traversal_s": 118.7023355870042,
+      "adv_train_s": 157.02811619499698,
+      "adv_loss": 0.013687992002815008,
+      "nodes": 179674,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 85,
+      "traversal_s": 101.05367893800576,
+      "adv_train_s": 180.67163624399836,
+      "adv_loss": 0.01378296921029687,
+      "nodes": 162190,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 86,
+      "traversal_s": 129.8458780650035,
+      "adv_train_s": 160.06590494800184,
+      "adv_loss": 0.013836976606398821,
+      "nodes": 184082,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 87,
+      "traversal_s": 35.004850389996136,
+      "adv_train_s": 164.8683613940011,
+      "adv_loss": 0.01368907280266285,
+      "nodes": 59082,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 88,
+      "traversal_s": 70.34596704800788,
+      "adv_train_s": 153.45534380799654,
+      "adv_loss": 0.013543032109737396,
+      "nodes": 98500,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 89,
+      "traversal_s": 145.68886278400169,
+      "adv_train_s": 166.36437114900036,
+      "adv_loss": 0.013444106560200453,
+      "nodes": 201532,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 90,
+      "traversal_s": 136.0797434970009,
+      "adv_train_s": 171.4296452109993,
+      "adv_loss": 0.01359974779188633,
+      "nodes": 210835,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 91,
+      "traversal_s": 33.526014312999905,
+      "adv_train_s": 160.5257559870006,
+      "adv_loss": 0.013519017957150936,
+      "nodes": 61290,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 92,
+      "traversal_s": 97.32908173000033,
+      "adv_train_s": 159.22465620000003,
+      "adv_loss": 0.01339827012270689,
+      "nodes": 138864,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 93,
+      "traversal_s": 82.56703756700153,
+      "adv_train_s": 163.2152212679939,
+      "adv_loss": 0.01331656752154231,
+      "nodes": 115879,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 94,
+      "traversal_s": 92.91192358600529,
+      "adv_train_s": 173.0665836229964,
+      "adv_loss": 0.013366596307605505,
+      "nodes": 131749,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 95,
+      "traversal_s": 34.52943628000503,
+      "adv_train_s": 153.7374952329992,
+      "adv_loss": 0.013384498655796051,
+      "nodes": 50496,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 96,
+      "traversal_s": 39.52251923100266,
+      "adv_train_s": 175.6595474919959,
+      "adv_loss": 0.013154068496078253,
+      "nodes": 54001,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 97,
+      "traversal_s": 71.57099894999556,
+      "adv_train_s": 161.76341474900255,
+      "adv_loss": 0.013041559141129255,
+      "nodes": 120983,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 98,
+      "traversal_s": 81.05934484000318,
+      "adv_train_s": 163.58833769099874,
+      "adv_loss": 0.013025955762714148,
+      "nodes": 114418,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 99,
+      "traversal_s": 114.46121438300179,
+      "adv_train_s": 177.0314069629967,
+      "adv_loss": 0.013002218212932348,
+      "nodes": 166996,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 100,
+      "traversal_s": 53.04564972299704,
+      "adv_train_s": 174.44942431800155,
+      "adv_loss": 0.012866027653217316,
+      "nodes": 78497,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 101,
+      "traversal_s": 127.27355588700448,
+      "adv_train_s": 155.9357537009928,
+      "adv_loss": 0.012831973377615213,
+      "nodes": 169420,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 102,
+      "traversal_s": 127.7298367839976,
+      "adv_train_s": 163.2637814280024,
+      "adv_loss": 0.01292539294809103,
+      "nodes": 180117,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 103,
+      "traversal_s": 64.85587202500028,
+      "adv_train_s": 161.07640907799941,
+      "adv_loss": 0.012764277402311563,
+      "nodes": 92067,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 104,
+      "traversal_s": 134.76765149899438,
+      "adv_train_s": 161.6766932850005,
+      "adv_loss": 0.012794220820069313,
+      "nodes": 185558,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 105,
+      "traversal_s": 38.49431320899748,
+      "adv_train_s": 166.6397571990019,
+      "adv_loss": 0.01273625111207366,
+      "nodes": 57306,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 106,
+      "traversal_s": 218.80483174600522,
+      "adv_train_s": 160.83630192899,
+      "adv_loss": 0.013245997484773397,
+      "nodes": 330230,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 107,
+      "traversal_s": 85.91995584800316,
+      "adv_train_s": 175.7910718150015,
+      "adv_loss": 0.013093802146613598,
+      "nodes": 122073,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 108,
+      "traversal_s": 80.25355391599442,
+      "adv_train_s": 164.28684640000574,
+      "adv_loss": 0.013092563021928072,
+      "nodes": 120985,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 109,
+      "traversal_s": 97.90812302900304,
+      "adv_train_s": 173.36678785099502,
+      "adv_loss": 0.01302060205489397,
+      "nodes": 152623,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 110,
+      "traversal_s": 45.43177979699976,
+      "adv_train_s": 170.87375497399626,
+      "adv_loss": 0.012870276812463999,
+      "nodes": 64878,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 111,
+      "traversal_s": 115.10916183600057,
+      "adv_train_s": 170.79019851899648,
+      "adv_loss": 0.012909523211419582,
+      "nodes": 172361,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 112,
+      "traversal_s": 47.37841291699442,
+      "adv_train_s": 166.72550231900095,
+      "adv_loss": 0.012860720045864582,
+      "nodes": 75246,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 113,
+      "traversal_s": 62.627628182010085,
+      "adv_train_s": 164.36045208699215,
+      "adv_loss": 0.012792665977030993,
+      "nodes": 87675,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 114,
+      "traversal_s": 50.73229985299986,
+      "adv_train_s": 157.07791406800243,
+      "adv_loss": 0.012651769910007715,
+      "nodes": 78003,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 115,
+      "traversal_s": 44.42424047100212,
+      "adv_train_s": 164.17903901799582,
+      "adv_loss": 0.012579838745296001,
+      "nodes": 66826,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 116,
+      "traversal_s": 60.93991600200388,
+      "adv_train_s": 164.8625784199976,
+      "adv_loss": 0.012557045556604862,
+      "nodes": 93723,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 117,
+      "traversal_s": 142.1469224579996,
+      "adv_train_s": 174.1802971540019,
+      "adv_loss": 0.012625270057469606,
+      "nodes": 214764,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 118,
+      "traversal_s": 75.57948934600427,
+      "adv_train_s": 179.0226294249951,
+      "adv_loss": 0.012683074455708265,
+      "nodes": 115669,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 119,
+      "traversal_s": 74.28902273499261,
+      "adv_train_s": 170.70915865800634,
+      "adv_loss": 0.01265442743897438,
+      "nodes": 102672,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 120,
+      "traversal_s": 125.53167358700011,
+      "adv_train_s": 169.26892713500274,
+      "adv_loss": 0.012638306710869074,
+      "nodes": 193248,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 121,
+      "traversal_s": 131.51492255299672,
+      "adv_train_s": 159.6328904789989,
+      "adv_loss": 0.012713866773992777,
+      "nodes": 198642,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 122,
+      "traversal_s": 74.34250371698727,
+      "adv_train_s": 159.46896018900588,
+      "adv_loss": 0.012636592146009207,
+      "nodes": 111054,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 123,
+      "traversal_s": 162.0322572179939,
+      "adv_train_s": 175.34145952300605,
+      "adv_loss": 0.012824909761548042,
+      "nodes": 246144,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 124,
+      "traversal_s": 129.98159516499436,
+      "adv_train_s": 154.77721149000718,
+      "adv_loss": 0.012923653703182936,
+      "nodes": 190343,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 125,
+      "traversal_s": 63.25842078599817,
+      "adv_train_s": 169.80884726600198,
+      "adv_loss": 0.012835627421736717,
+      "nodes": 89378,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 126,
+      "traversal_s": 73.77794805099256,
+      "adv_train_s": 166.48960576800891,
+      "adv_loss": 0.01273672515526414,
+      "nodes": 113316,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 127,
+      "traversal_s": 147.84766048099846,
+      "adv_train_s": 164.88780939799472,
+      "adv_loss": 0.012907500378787518,
+      "nodes": 215035,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 128,
+      "traversal_s": 131.8180760230025,
+      "adv_train_s": 167.22810797500279,
+      "adv_loss": 0.012964685447514057,
+      "nodes": 186053,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 129,
+      "traversal_s": 175.3115427590019,
+      "adv_train_s": 164.28931910199753,
+      "adv_loss": 0.01312542101368308,
+      "nodes": 260129,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 130,
+      "traversal_s": 59.23515169299935,
+      "adv_train_s": 160.31675201300095,
+      "adv_loss": 0.013079558033496141,
+      "nodes": 83629,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 131,
+      "traversal_s": 50.45021083900065,
+      "adv_train_s": 165.89413652499934,
+      "adv_loss": 0.01300373999401927,
+      "nodes": 68506,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 132,
+      "traversal_s": 116.9689212099911,
+      "adv_train_s": 173.40868363000482,
+      "adv_loss": 0.013023216743022203,
+      "nodes": 158563,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 133,
+      "traversal_s": 110.30911774299602,
+      "adv_train_s": 173.36037873700116,
+      "adv_loss": 0.012912629637867212,
+      "nodes": 153146,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 134,
+      "traversal_s": 144.59987575701234,
+      "adv_train_s": 162.48679207599343,
+      "adv_loss": 0.012797667179256678,
+      "nodes": 206966,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 135,
+      "traversal_s": 162.5024774140038,
+      "adv_train_s": 167.76788892399782,
+      "adv_loss": 0.013068366330116987,
+      "nodes": 240579,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 136,
+      "traversal_s": 79.12936045900278,
+      "adv_train_s": 176.20755328299856,
+      "adv_loss": 0.012953346595168114,
+      "nodes": 107526,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 137,
+      "traversal_s": 130.74258417600504,
+      "adv_train_s": 168.36803790599515,
+      "adv_loss": 0.012936986517161131,
+      "nodes": 194926,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 138,
+      "traversal_s": 75.00214141400647,
+      "adv_train_s": 166.80861926799116,
+      "adv_loss": 0.012953635305166245,
+      "nodes": 106484,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 139,
+      "traversal_s": 154.6993754379946,
+      "adv_train_s": 160.85508913900412,
+      "adv_loss": 0.012975820805877447,
+      "nodes": 215147,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 140,
+      "traversal_s": 106.01164954299747,
+      "adv_train_s": 154.0017514909996,
+      "adv_loss": 0.01295138942077756,
+      "nodes": 145896,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 141,
+      "traversal_s": 105.5809690649985,
+      "adv_train_s": 162.03273017299944,
+      "adv_loss": 0.012923268135637045,
+      "nodes": 141558,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 142,
+      "traversal_s": 75.03193234999344,
+      "adv_train_s": 162.14011454700812,
+      "adv_loss": 0.01284955209121108,
+      "nodes": 94926,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 143,
+      "traversal_s": 35.90834351399826,
+      "adv_train_s": 162.408931046004,
+      "adv_loss": 0.012739410158246756,
+      "nodes": 54118,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 144,
+      "traversal_s": 66.65631491800013,
+      "adv_train_s": 173.02928553699894,
+      "adv_loss": 0.012774666771292686,
+      "nodes": 102325,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 145,
+      "traversal_s": 56.08404190500005,
+      "adv_train_s": 167.69183271500515,
+      "adv_loss": 0.012645853217691183,
+      "nodes": 80012,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 146,
+      "traversal_s": 54.16305918900616,
+      "adv_train_s": 167.845023201,
+      "adv_loss": 0.012612359132617712,
+      "nodes": 72417,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 147,
+      "traversal_s": 66.10539285899722,
+      "adv_train_s": 169.96553636799945,
+      "adv_loss": 0.012449444271624088,
+      "nodes": 84633,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 148,
+      "traversal_s": 57.34140045000822,
+      "adv_train_s": 154.567627092998,
+      "adv_loss": 0.012378291692584753,
+      "nodes": 78309,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 149,
+      "traversal_s": 143.52862072899734,
+      "adv_train_s": 176.77861622400815,
+      "adv_loss": 0.01233619824051857,
+      "nodes": 195161,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 150,
+      "traversal_s": 104.14027288700163,
+      "adv_train_s": 169.44298529299704,
+      "adv_loss": 0.012399697210639715,
+      "nodes": 158685,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 151,
+      "traversal_s": 116.32152274400869,
+      "adv_train_s": 169.98161690898996,
+      "adv_loss": 0.012355819810181856,
+      "nodes": 162320,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 152,
+      "traversal_s": 55.582635687998845,
+      "adv_train_s": 179.02291230700212,
+      "adv_loss": 0.012207047548145056,
+      "nodes": 94468,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 153,
+      "traversal_s": 47.39399430900812,
+      "adv_train_s": 151.84572790499806,
+      "adv_loss": 0.012233089655637741,
+      "nodes": 71921,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 154,
+      "traversal_s": 63.25645296800212,
+      "adv_train_s": 171.82440108599985,
+      "adv_loss": 0.012078009080141783,
+      "nodes": 99375,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 155,
+      "traversal_s": 48.76257456700114,
+      "adv_train_s": 150.4231843880043,
+      "adv_loss": 0.01193338306620717,
+      "nodes": 66946,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 156,
+      "traversal_s": 70.01750275799714,
+      "adv_train_s": 171.55186551500083,
+      "adv_loss": 0.011949305422604084,
+      "nodes": 97393,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 157,
+      "traversal_s": 46.986556179996114,
+      "adv_train_s": 158.45819540100638,
+      "adv_loss": 0.011888324283063412,
+      "nodes": 70282,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 158,
+      "traversal_s": 210.9245327259996,
+      "adv_train_s": 165.76745422800013,
+      "adv_loss": 0.012084702961146832,
+      "nodes": 290440,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 159,
+      "traversal_s": 96.13650881799549,
+      "adv_train_s": 166.5790788739978,
+      "adv_loss": 0.012154378462582827,
+      "nodes": 138104,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 160,
+      "traversal_s": 62.63371917800396,
+      "adv_train_s": 156.52374648399564,
+      "adv_loss": 0.011920788325369358,
+      "nodes": 94107,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 161,
+      "traversal_s": 58.762408223999955,
+      "adv_train_s": 168.2690201489968,
+      "adv_loss": 0.01184365525841713,
+      "nodes": 85713,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 162,
+      "traversal_s": 167.97526936399663,
+      "adv_train_s": 165.13995298000373,
+      "adv_loss": 0.012004431337118149,
+      "nodes": 241280,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 163,
+      "traversal_s": 67.05334326899174,
+      "adv_train_s": 165.37995383500675,
+      "adv_loss": 0.011969726998358965,
+      "nodes": 104500,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 164,
+      "traversal_s": 90.96321253600036,
+      "adv_train_s": 161.55090900500363,
+      "adv_loss": 0.012015925254672766,
+      "nodes": 123868,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 165,
+      "traversal_s": 65.15655016500386,
+      "adv_train_s": 166.6113647509992,
+      "adv_loss": 0.01189821818843484,
+      "nodes": 87095,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 166,
+      "traversal_s": 146.97538192199863,
+      "adv_train_s": 159.39406139200582,
+      "adv_loss": 0.012019720859825611,
+      "nodes": 213674,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 167,
+      "traversal_s": 81.0636017220022,
+      "adv_train_s": 174.12967589899927,
+      "adv_loss": 0.012055402155965567,
+      "nodes": 115291,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 168,
+      "traversal_s": 27.09049886099092,
+      "adv_train_s": 159.65739536700858,
+      "adv_loss": 0.011930854059755802,
+      "nodes": 43553,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 169,
+      "traversal_s": 33.61177639900416,
+      "adv_train_s": 162.86589888399612,
+      "adv_loss": 0.01196419121697545,
+      "nodes": 56082,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 170,
+      "traversal_s": 53.459698689992365,
+      "adv_train_s": 160.2092387330049,
+      "adv_loss": 0.011912854854017496,
+      "nodes": 71553,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 171,
+      "traversal_s": 104.56299912100803,
+      "adv_train_s": 173.91587493999396,
+      "adv_loss": 0.011752532329410315,
+      "nodes": 153520,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 172,
+      "traversal_s": 52.29133526299847,
+      "adv_train_s": 158.0097003560004,
+      "adv_loss": 0.01169123686850071,
+      "nodes": 78708,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 173,
+      "traversal_s": 122.81714135799848,
+      "adv_train_s": 165.62439943599747,
+      "adv_loss": 0.011828177608549595,
+      "nodes": 190992,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 174,
+      "traversal_s": 43.416204027991625,
+      "adv_train_s": 170.62210277800477,
+      "adv_loss": 0.012012457475066185,
+      "nodes": 63036,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 175,
+      "traversal_s": 105.52112330698947,
+      "adv_train_s": 161.49827040300806,
+      "adv_loss": 0.01196816610172391,
+      "nodes": 151367,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 176,
+      "traversal_s": 65.39782328600268,
+      "adv_train_s": 172.67597732399736,
+      "adv_loss": 0.011905581690371037,
+      "nodes": 94487,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 177,
+      "traversal_s": 96.80117078900366,
+      "adv_train_s": 162.21962171400082,
+      "adv_loss": 0.011822996661067009,
+      "nodes": 142150,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 178,
+      "traversal_s": 85.43861168400326,
+      "adv_train_s": 163.91487102799874,
+      "adv_loss": 0.011773781385272741,
+      "nodes": 115239,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 179,
+      "traversal_s": 87.31290419900324,
+      "adv_train_s": 168.43097307199787,
+      "adv_loss": 0.011742991860955954,
+      "nodes": 128454,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 180,
+      "traversal_s": 53.13885769800254,
+      "adv_train_s": 162.44655968999723,
+      "adv_loss": 0.011685876175761223,
+      "nodes": 71619,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 181,
+      "traversal_s": 77.1861969620004,
+      "adv_train_s": 166.7490108080019,
+      "adv_loss": 0.011550099588930607,
+      "nodes": 107875,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 182,
+      "traversal_s": 101.18268568400526,
+      "adv_train_s": 174.7148270369944,
+      "adv_loss": 0.011591444257646799,
+      "nodes": 149025,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 183,
+      "traversal_s": 56.51806360200135,
+      "adv_train_s": 167.55721052300214,
+      "adv_loss": 0.011559649836272001,
+      "nodes": 85045,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 184,
+      "traversal_s": 128.9319551350054,
+      "adv_train_s": 162.09118759799458,
+      "adv_loss": 0.011600206140428782,
+      "nodes": 198334,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 185,
+      "traversal_s": 69.7656759859965,
+      "adv_train_s": 161.98374555300688,
+      "adv_loss": 0.011526509653776884,
+      "nodes": 96734,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 186,
+      "traversal_s": 211.22987651999574,
+      "adv_train_s": 161.435678423004,
+      "adv_loss": 0.011910274624824524,
+      "nodes": 313486,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 187,
+      "traversal_s": 65.66235250500176,
+      "adv_train_s": 175.9629502059979,
+      "adv_loss": 0.011847090441733599,
+      "nodes": 112067,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 188,
+      "traversal_s": 62.448569585008954,
+      "adv_train_s": 174.33773532599298,
+      "adv_loss": 0.011742924340069294,
+      "nodes": 98881,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 189,
+      "traversal_s": 41.260332125995774,
+      "adv_train_s": 189.335203242008,
+      "adv_loss": 0.011723554693162441,
+      "nodes": 71716,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 190,
+      "traversal_s": 50.497766228996625,
+      "adv_train_s": 168.5206327470005,
+      "adv_loss": 0.011663590092211962,
+      "nodes": 85881,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 191,
+      "traversal_s": 79.88911012800963,
+      "adv_train_s": 140.22282119199372,
+      "adv_loss": 0.01160696242004633,
+      "nodes": 144889,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 192,
+      "traversal_s": 83.10060489500029,
+      "adv_train_s": 128.64765783199982,
+      "adv_loss": 0.011629470158368349,
+      "nodes": 149955,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 193,
+      "traversal_s": 82.9638984589983,
+      "adv_train_s": 181.65683283800172,
+      "adv_loss": 0.011619997676461935,
+      "nodes": 150065,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 194,
+      "traversal_s": 40.60202155200386,
+      "adv_train_s": 156.28143407199968,
+      "adv_loss": 0.011512586381286383,
+      "nodes": 71005,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 195,
+      "traversal_s": 40.684047347996966,
+      "adv_train_s": 133.27835742099705,
+      "adv_loss": 0.01149768428876996,
+      "nodes": 72859,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 196,
+      "traversal_s": 78.45577234200027,
+      "adv_train_s": 124.88383309799974,
+      "adv_loss": 0.011527505237609148,
+      "nodes": 148844,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 197,
+      "traversal_s": 52.46643861300254,
+      "adv_train_s": 134.31951264299278,
+      "adv_loss": 0.011419534683227539,
+      "nodes": 96362,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 198,
+      "traversal_s": 94.52238842400402,
+      "adv_train_s": 125.77502555799583,
+      "adv_loss": 0.011456000618636608,
+      "nodes": 184825,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 199,
+      "traversal_s": 139.46633194499736,
+      "adv_train_s": 177.78407162200165,
+      "adv_loss": 0.011544298846274614,
+      "nodes": 234386,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    },
+    {
+      "iteration": 200,
+      "traversal_s": 56.2322478369897,
+      "adv_train_s": 167.47095373700722,
+      "adv_loss": 0.011521861888468266,
+      "nodes": 102090,
+      "adv_memory": 1000000,
+      "strategy_memory": 1000000
+    }
+  ],
+  "machine": {
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "logical_cpus": 32,
+    "ram_gb": null,
+    "python": "3.12.3",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4",
+    "tf_devices": [
+      "CPU"
+    ]
+  },
+  "openspiel": "2.0.2"
+}

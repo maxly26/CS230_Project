@@ -1,0 +1,20 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796025209.164745 2536262 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796025209.211554 2536262 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796025211.098900 2536262 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+holdem_tokenmlp_armB_seed0: universal_poker(betting=limit,numPlayers=2,numRounds=4,blind=10 5,firstPlayer=2 1 1 1,numSuits=4,numRanks=13,numHoleCards=2,numBoardCards=0 3 1 1,raiseSize=10 10 20 20,maxRaises=3 4 4 4,bettingAbstraction=fcpa)
+E0000 00:00:1796025212.095167 2536262 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected
+inputs [32, 14], params 30243
+  it 1: traversal 15.2s (72890 nodes), adv train 8.8s, loss 0.02231, memories 14032/21848
+  it 2: traversal 53.7s (179401 nodes), adv train 9.1s, loss 0.03192, memories 59157/70296
+  it 3: traversal 71.1s (238979 nodes), adv train 9.6s, loss 0.03557, memories 119007/134292
+  it 4: traversal 26.7s (87607 nodes), adv train 9.3s, loss 0.02741, memories 138708/159270
+  it 5: traversal 29.7s (101223 nodes), adv train 9.2s, loss 0.02355, memories 159657/189021
+  reloaded policy: max |difference| on 512 inputs = 0.00e+00
+  vs random      :   +181.4 bb/100 (± 7.4 SE, 4000 hands)   [as BB +160, as SB +203]
+  vs always_call :     +3.4 bb/100 (± 3.5 SE, 4000 hands)   [as BB +19, as SB -12]
+  vs always_raise:    -47.9 bb/100 (± 15.2 SE, 4000 hands)   [as BB -33, as SB -62]
+  timing: traversal 196s, adv train 46s, policy train 5s, eval 3s; peak RSS 1237 MB
+Saved results/diag_holdem/pilot/holdem_tokenmlp_armB_seed0.json / .csv / .policy.weights.h5

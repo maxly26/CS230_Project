@@ -1,0 +1,40 @@
+2026-12-01T21:58:30Z start holdem_transformer_armA_seed0
+2026-12-01T21:58:30Z start holdem_transformer_armB_seed0
+2026-12-01T21:58:30Z start holdem_transformer_armA_seed1
+2026-12-01T21:58:30Z start holdem_transformer_armB_seed1
+2026-12-01T21:58:30Z start holdem_transformer_armA_seed2
+2026-12-01T21:58:30Z start holdem_transformer_armB_seed2
+2026-12-01T21:58:30Z start holdem_transformer_armA_seed3
+2026-12-01T21:58:30Z start holdem_transformer_armB_seed3
+2026-12-01T21:58:30Z start holdem_transformer_armA_seed4
+2026-12-01T21:58:30Z start holdem_transformer_armB_seed4
+2026-12-01T21:58:30Z start holdem_tokenmlp_armA_seed0
+2026-12-01T21:58:30Z start holdem_tokenmlp_armB_seed0
+2026-12-01T21:58:30Z start holdem_tokenmlp_armA_seed1
+2026-12-01T21:58:30Z start holdem_tokenmlp_armB_seed1
+2026-12-01T21:58:30Z start holdem_tokenmlp_armA_seed2
+2026-12-01T21:58:30Z start holdem_tokenmlp_armB_seed2
+2026-12-01T21:58:30Z start holdem_tokenmlp_armA_seed3
+2026-12-01T21:58:30Z start holdem_tokenmlp_armB_seed3
+2026-12-01T21:58:30Z start holdem_tokenmlp_armA_seed4
+2026-12-01T21:58:30Z start holdem_tokenmlp_armB_seed4
+2026-12-02T06:19:41Z end holdem_tokenmlp_armA_seed3 exit 0
+2026-12-02T06:29:11Z end holdem_tokenmlp_armA_seed2 exit 0
+2026-12-02T06:39:39Z end holdem_tokenmlp_armA_seed4 exit 0
+2026-12-02T06:44:00Z end holdem_tokenmlp_armA_seed0 exit 0
+2026-12-02T06:46:39Z end holdem_tokenmlp_armA_seed1 exit 0
+2026-12-02T06:52:37Z end holdem_tokenmlp_armB_seed4 exit 0
+2026-12-02T06:54:35Z end holdem_tokenmlp_armB_seed2 exit 0
+2026-12-02T06:55:34Z end holdem_tokenmlp_armB_seed3 exit 0
+2026-12-02T07:07:49Z end holdem_tokenmlp_armB_seed1 exit 0
+2026-12-02T07:11:44Z end holdem_tokenmlp_armB_seed0 exit 0
+2026-12-02T14:44:10Z end holdem_transformer_armB_seed2 exit 0
+2026-12-02T14:54:35Z end holdem_transformer_armB_seed1 exit 0
+2026-12-02T15:01:56Z end holdem_transformer_armB_seed3 exit 0
+2026-12-02T15:02:19Z end holdem_transformer_armB_seed0 exit 0
+2026-12-02T15:09:32Z end holdem_transformer_armB_seed4 exit 0
+2026-12-02T15:28:36Z end holdem_transformer_armA_seed2 exit 0
+2026-12-02T15:39:35Z end holdem_transformer_armA_seed3 exit 0
+2026-12-02T15:48:44Z end holdem_transformer_armA_seed0 exit 0
+2026-12-02T15:50:53Z end holdem_transformer_armA_seed4 exit 0
+2026-12-02T16:01:48Z end holdem_transformer_armA_seed1 exit 0

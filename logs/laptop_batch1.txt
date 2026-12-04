@@ -1,0 +1,6 @@
+2p_transformer_wager_traincap2-4_seed0 train --model transformer --encoding wager --train-caps 2 4 --seed 0
+2p_transformer_wager_traincap2-4_seed1 train --model transformer --encoding wager --train-caps 2 4 --seed 1
+2p_transformer_wager_traincap2-4_seed2 train --model transformer --encoding wager --train-caps 2 4 --seed 2
+2p_transformer_wager_traincap2-4_seed3 train --model transformer --encoding wager --train-caps 2 4 --seed 3
+2p_transformer_wager_traincap2-4_seed4 train --model transformer --encoding wager --train-caps 2 4 --seed 4
+2p_transformer_level_traincap2-4_seed0 train --model transformer --encoding level --train-caps 2 4 --seed 0

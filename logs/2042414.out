@@ -1,0 +1,51 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796169942.950003 1007475 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1796169947.591329 1007475 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+ABLATION train caps [2], transformer / depth, seed 1: 29,891 parameters, 300 traversals per (game, seat), per-seat advantage networks
+iter    5  adv loss 0.0113  383s  NashConv  cap2 2.8320  cap3 3.9208  cap4 4.7735  cap5 5.2967
+iter   10  adv loss 0.0087  771s  NashConv  cap2 1.2701  cap3 1.7959  cap4 2.0442  cap5 2.3381
+iter   15  adv loss 0.0074  1162s  NashConv  cap2 0.7792  cap3 1.2051  cap4 1.2599  cap5 1.3590
+iter   20  adv loss 0.0066  1550s  NashConv  cap2 0.7590  cap3 1.5457  cap4 0.9698  cap5 2.1682
+iter   25  adv loss 0.0065  1935s  NashConv  cap2 0.6756  cap3 0.9325  cap4 1.0864  cap5 1.1322
+iter   30  adv loss 0.0066  2324s  NashConv  cap2 0.6432  cap3 1.0300  cap4 0.9838  cap5 1.0956
+iter   35  adv loss 0.0068  2728s  NashConv  cap2 0.5497  cap3 0.6746  cap4 0.7476  cap5 0.8093
+iter   40  adv loss 0.0070  3134s  NashConv  cap2 0.5130  cap3 0.8982  cap4 0.7233  cap5 0.7930
+iter   45  adv loss 0.0073  3541s  NashConv  cap2 0.5699  cap3 0.7406  cap4 0.8142  cap5 0.8677
+iter   50  adv loss 0.0075  3952s  NashConv  cap2 0.6110  cap3 0.7292  cap4 0.7856  cap5 0.8668
+iter   55  adv loss 0.0074  4372s  NashConv  cap2 0.5298  cap3 2.0083  cap4 1.4199  cap5 1.6823
+iter   60  adv loss 0.0075  4789s  NashConv  cap2 0.5449  cap3 0.7274  cap4 0.7484  cap5 0.7783
+iter   65  adv loss 0.0073  5212s  NashConv  cap2 0.5486  cap3 0.6866  cap4 0.8444  cap5 0.9213
+iter   70  adv loss 0.0071  5632s  NashConv  cap2 0.5398  cap3 0.8494  cap4 0.7470  cap5 0.7667
+iter   75  adv loss 0.0073  6059s  NashConv  cap2 0.5649  cap3 0.7654  cap4 0.8731  cap5 0.9828
+iter   80  adv loss 0.0076  6480s  NashConv  cap2 0.7161  cap3 0.7490  cap4 0.7438  cap5 0.7333
+iter   85  adv loss 0.0077  6902s  NashConv  cap2 0.5310  cap3 0.6693  cap4 0.8563  cap5 1.0794
+iter   90  adv loss 0.0074  7318s  NashConv  cap2 0.5235  cap3 1.1349  cap4 0.9836  cap5 1.5115
+iter   95  adv loss 0.0073  7733s  NashConv  cap2 0.5897  cap3 0.8125  cap4 0.9172  cap5 1.0050
+iter  100  adv loss 0.0070  8166s  NashConv  cap2 0.4692  cap3 0.6686  cap4 0.6693  cap5 0.7259
+iter  105  adv loss 0.0072  8600s  NashConv  cap2 0.5469  cap3 0.8577  cap4 1.0719  cap5 1.1584
+iter  110  adv loss 0.0071  9040s  NashConv  cap2 0.5065  cap3 0.7380  cap4 0.7651  cap5 0.7904
+iter  115  adv loss 0.0072  9475s  NashConv  cap2 0.6072  cap3 0.7729  cap4 0.8775  cap5 0.9704
+iter  120  adv loss 0.0070  9899s  NashConv  cap2 0.5714  cap3 0.5347  cap4 0.6204  cap5 0.7102
+iter  125  adv loss 0.0071  10315s  NashConv  cap2 0.5637  cap3 1.0173  cap4 0.7381  cap5 0.9884
+iter  130  adv loss 0.0070  10731s  NashConv  cap2 0.4905  cap3 0.5663  cap4 0.6087  cap5 0.6438
+iter  135  adv loss 0.0070  11169s  NashConv  cap2 0.4647  cap3 0.5408  cap4 0.5435  cap5 0.5954
+iter  140  adv loss 0.0069  11606s  NashConv  cap2 0.4578  cap3 0.5492  cap4 0.6659  cap5 0.7532
+iter  145  adv loss 0.0071  12055s  NashConv  cap2 0.5796  cap3 0.7436  cap4 0.6742  cap5 0.7108
+iter  150  adv loss 0.0069  12491s  NashConv  cap2 0.5177  cap3 0.6813  cap4 0.6769  cap5 1.1937
+iter  155  adv loss 0.0070  12942s  NashConv  cap2 0.6066  cap3 0.7375  cap4 0.7223  cap5 0.7219
+iter  160  adv loss 0.0070  13382s  NashConv  cap2 0.4180  cap3 0.7325  cap4 0.5489  cap5 0.8501
+iter  165  adv loss 0.0072  13821s  NashConv  cap2 0.5582  cap3 0.6971  cap4 0.8019  cap5 1.0188
+iter  170  adv loss 0.0071  14261s  NashConv  cap2 0.4027  cap3 0.4566  cap4 0.4677  cap5 0.4752
+iter  175  adv loss 0.0075  14702s  NashConv  cap2 0.4455  cap3 0.8437  cap4 0.9216  cap5 1.0209
+iter  180  adv loss 0.0074  15143s  NashConv  cap2 0.5163  cap3 0.9283  cap4 0.6673  cap5 1.1079
+iter  185  adv loss 0.0073  15584s  NashConv  cap2 0.4508  cap3 0.5562  cap4 0.6324  cap5 0.6621
+iter  190  adv loss 0.0074  16017s  NashConv  cap2 0.4367  cap3 0.6087  cap4 0.6422  cap5 1.0069
+iter  195  adv loss 0.0075  16453s  NashConv  cap2 0.5137  cap3 0.8218  cap4 0.6900  cap5 0.8717
+iter  200  adv loss 0.0076  16883s  NashConv  cap2 0.4774  cap3 0.8108  cap4 0.7551  cap5 0.9665
+Saved
+  results/ablation_betting/cap2_2p_transformer_depth_traincap2_seed1.csv
+  results/ablation_betting/cap3_2p_transformer_depth_traincap2_seed1.csv
+  results/ablation_betting/cap4_2p_transformer_depth_traincap2_seed1.csv
+  results/ablation_betting/cap5_2p_transformer_depth_traincap2_seed1.csv
+  results/ablation_betting/cap2_2p_transformer_depth_traincap2_seed1.policy.weights.h5

@@ -1,0 +1,47 @@
+{
+  "command": "train",
+  "model": "tokenmlp",
+  "encoding": "level",
+  "train_caps": [
+    2
+  ],
+  "eval_caps": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed": 4,
+  "iterations": 200,
+  "eval_every": 5,
+  "traversal_budget": 600,
+  "train_steps": 1000,
+  "lr": 0.001,
+  "out_dir": "results/ablation_betting",
+  "ablation": "ablation_betting.py (betting-depth features)",
+  "traversals_per_pair": 300,
+  "shared": false,
+  "num_params": 30115,
+  "policy_params": 30115,
+  "input_columns": 10,
+  "raise_caps": {
+    "2": [
+      2,
+      2
+    ],
+    "3": [
+      3,
+      3
+    ],
+    "4": [
+      4,
+      4
+    ],
+    "5": [
+      5,
+      5
+    ]
+  },
+  "eval_cap": 4,
+  "seen": false
+}

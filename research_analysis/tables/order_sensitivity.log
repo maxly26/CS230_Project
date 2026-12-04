@@ -1,0 +1,36 @@
+Transformer                  seed 0 2p  intact 0.0668 (logged 0.0668)  shuffled 0.1180  no positions 0.8080
+Transformer                  seed 0 3p  intact 0.1887 (logged 0.1887)  shuffled 0.6153  no positions 1.7220
+Transformer                  seed 0 4p  intact 0.3998 (logged 0.3998)  shuffled 1.6337  no positions 2.7058
+Transformer                  seed 1 2p  intact 0.0746 (logged 0.0746)  shuffled 0.3212  no positions 1.0412
+Transformer                  seed 1 3p  intact 0.1161 (logged 0.1161)  shuffled 0.4906  no positions 2.1824
+Transformer                  seed 1 4p  intact 0.2504 (logged 0.2504)  shuffled 1.0955  no positions 3.4726
+Transformer                  seed 2 2p  intact 0.0766 (logged 0.0766)  shuffled 0.2132  no positions 0.6380
+Transformer                  seed 2 3p  intact 0.1386 (logged 0.1386)  shuffled 0.1623  no positions 1.3549
+Transformer                  seed 2 4p  intact 0.3266 (logged 0.3266)  shuffled 0.4778  no positions 2.1496
+Transformer                  seed 3 2p  intact 0.0687 (logged 0.0687)  shuffled 0.2442  no positions 0.4416
+Transformer                  seed 3 3p  intact 0.1939 (logged 0.1939)  shuffled 0.3135  no positions 1.1067
+Transformer                  seed 3 4p  intact 0.4306 (logged 0.4306)  shuffled 0.6409  no positions 1.8736
+Transformer                  seed 4 2p  intact 0.0919 (logged 0.0919)  shuffled 0.3364  no positions 1.1147
+Transformer                  seed 4 3p  intact 0.0856 (logged 0.0856)  shuffled 0.4262  no positions 1.9967
+Transformer                  seed 4 4p  intact 0.2249 (logged 0.2249)  shuffled 0.6222  no positions 3.0053
+Token MLP                    seed 0 2p  intact 0.0966 (logged 0.0966)  shuffled 0.2276  no positions 0.7319
+Token MLP                    seed 0 3p  intact 0.1179 (logged 0.1179)  shuffled 0.4508  no positions 1.8379
+Token MLP                    seed 0 4p  intact 0.4170 (logged 0.4170)  shuffled 1.7343  no positions 3.0723
+Token MLP                    seed 1 2p  intact 0.0671 (logged 0.0671)  shuffled 0.0860  no positions 0.7550
+Token MLP                    seed 1 3p  intact 0.0896 (logged 0.0896)  shuffled 0.2469  no positions 1.7093
+Token MLP                    seed 1 4p  intact 0.3281 (logged 0.3281)  shuffled 0.5930  no positions 2.8649
+Token MLP                    seed 2 2p  intact 0.0565 (logged 0.0565)  shuffled 0.2591  no positions 0.5788
+Token MLP                    seed 2 3p  intact 0.1379 (logged 0.1379)  shuffled 1.6126  no positions 1.3999
+Token MLP                    seed 2 4p  intact 0.3769 (logged 0.3769)  shuffled 3.6232  no positions 2.2857
+Token MLP                    seed 3 2p  intact 0.0977 (logged 0.0977)  shuffled 0.1143  no positions 0.4352
+Token MLP                    seed 3 3p  intact 0.0674 (logged 0.0674)  shuffled 0.2052  no positions 1.2374
+Token MLP                    seed 3 4p  intact 0.3230 (logged 0.3230)  shuffled 0.7638  no positions 2.1742
+Token MLP                    seed 4 2p  intact 0.0958 (logged 0.0958)  shuffled 0.7856  no positions 0.5655
+Token MLP                    seed 4 3p  intact 0.1077 (logged 0.1077)  shuffled 3.2230  no positions 1.3313
+Token MLP                    seed 4 4p  intact 0.3460 (logged 0.3460)  shuffled 4.1282  no positions 2.1394
+{'model': 'Transformer', 'players': 2, 'n_seeds': 5, 'intact_mean': np.float64(0.07574355749777337), 'shuffled_mean': np.float64(0.2466172727226406), 'shuffled_increase': np.float64(0.17087371522486725), 'shuffled_sd_increase': np.float64(0.0816631877335141), 'p_paired_shuffled': np.float64(0.009456193543788325), 'seeds_worse_shuffled': 5, 'removed_mean': np.float64(0.8086916645284218), 'removed_increase': np.float64(0.7329481070306485), 'removed_sd_increase': np.float64(0.27283856740102536), 'p_paired_removed': np.float64(0.0038661470586893072), 'seeds_worse_removed': 5, 'max_reload_mismatch': np.float64(2.9723126737657424e-08)}
+{'model': 'Transformer', 'players': 3, 'n_seeds': 5, 'intact_mean': np.float64(0.14456520251177046), 'shuffled_mean': np.float64(0.40160950230193404), 'shuffled_increase': np.float64(0.2570442997901636), 'shuffled_sd_increase': np.float64(0.1752482541278708), 'p_paired_shuffled': np.float64(0.03050823130379485), 'seeds_worse_shuffled': 5, 'removed_mean': np.float64(1.6725458301827287), 'removed_increase': np.float64(1.5279806276709587), 'removed_sd_increase': np.float64(0.4775637065574807), 'p_paired_removed': np.float64(0.0020198336125714176), 'seeds_worse_removed': 5, 'max_reload_mismatch': np.float64(4.393945662872767e-08)}
+{'model': 'Transformer', 'players': 4, 'n_seeds': 5, 'intact_mean': np.float64(0.3264696610525895), 'shuffled_mean': np.float64(0.8940326618032101), 'shuffled_increase': np.float64(0.5675630007506205), 'shuffled_sd_increase': np.float64(0.46121910021954116), 'p_paired_shuffled': np.float64(0.05128787346788092), 'seeds_worse_shuffled': 5, 'removed_mean': np.float64(2.641379670891221), 'removed_increase': np.float64(2.3149100098386315), 'removed_sd_increase': np.float64(0.714515497085375), 'p_paired_removed': np.float64(0.0019269665371205798), 'seeds_worse_removed': 5, 'max_reload_mismatch': np.float64(3.030077472265802e-08)}
+{'model': 'Token MLP', 'players': 2, 'n_seeds': 5, 'intact_mean': np.float64(0.08275229797610435), 'shuffled_mean': np.float64(0.2945093318338274), 'shuffled_increase': np.float64(0.21175703385772304), 'shuffled_sd_increase': np.float64(0.2785811922129152), 'p_paired_shuffled': np.float64(0.16441365273866215), 'seeds_worse_shuffled': 5, 'removed_mean': np.float64(0.6132820655337092), 'removed_increase': np.float64(0.5305297675576048), 'removed_sd_increase': np.float64(0.13853864485085327), 'p_paired_removed': np.float64(0.001021330971043114), 'seeds_worse_removed': 5, 'max_reload_mismatch': np.float64(5.1812465595713064e-08)}
+{'model': 'Token MLP', 'players': 3, 'n_seeds': 5, 'intact_mean': np.float64(0.10412427933314745), 'shuffled_mean': np.float64(1.1477024014615012), 'shuffled_increase': np.float64(1.0435781221283538), 'shuffled_sd_increase': np.float64(1.283460864920969), 'p_paired_shuffled': np.float64(0.1431861700283524), 'seeds_worse_shuffled': 5, 'removed_mean': np.float64(1.5031679493049115), 'removed_increase': np.float64(1.399043669971764), 'removed_sd_increase': np.float64(0.2518528684168), 'p_paired_removed': np.float64(0.00024151146286198813), 'seeds_worse_removed': 5, 'max_reload_mismatch': np.float64(3.794412456459284e-08)}
+{'model': 'Token MLP', 'players': 4, 'n_seeds': 5, 'intact_mean': np.float64(0.35817451178601106), 'shuffled_mean': np.float64(2.1685103957423637), 'shuffled_increase': np.float64(1.8103358839563526), 'shuffled_sd_increase': np.float64(1.6168735060009358), 'p_paired_shuffled': np.float64(0.0665089432776812), 'seeds_worse_shuffled': 5, 'removed_mean': np.float64(2.5072845986518755), 'removed_increase': np.float64(2.149110086865865), 'removed_sd_increase': np.float64(0.41217413782767326), 'p_paired_removed': np.float64(0.0003093818399261249), 'seeds_worse_removed': 5, 'max_reload_mismatch': np.float64(1.5972837030808762e-07)}

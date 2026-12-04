@@ -1,0 +1,54 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795093533.609893 1805664 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795093533.682996 1805664 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795093536.475224 1805664 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1795093537.870357 1805664 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+kuhn_poker, train on [2, 3] players, zero-shot on [4], transformer (shared) (29,858 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+WARNING:tensorflow:5 out of the last 47 calls to <function DeepCFR.predict.<locals>.<lambda> at 0x71b4c9add6c0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+WARNING:tensorflow:6 out of the last 48 calls to <function DeepCFR.predict.<locals>.<lambda> at 0x71b4edca7ec0> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+iter    5  adv loss 0.0118  420s  NashConv  2p 0.1299  3p 0.2891  4p 0.6062
+iter   10  adv loss 0.0114  852s  NashConv  2p 0.0944  3p 0.1428  4p 0.3766
+iter   15  adv loss 0.0122  1290s  NashConv  2p 0.0713  3p 0.1057  4p 0.2537
+iter   20  adv loss 0.0132  1736s  NashConv  2p 0.0685  3p 0.1011  4p 0.3365
+iter   25  adv loss 0.0128  2192s  NashConv  2p 0.0538  3p 0.0788  4p 0.2495
+iter   30  adv loss 0.0138  2651s  NashConv  2p 0.0484  3p 0.1802  4p 0.5808
+iter   35  adv loss 0.0130  3110s  NashConv  2p 0.0797  3p 0.1420  4p 0.3590
+iter   40  adv loss 0.0129  3573s  NashConv  2p 0.0803  3p 0.1580  4p 0.3404
+iter   45  adv loss 0.0131  4045s  NashConv  2p 0.0846  3p 0.1424  4p 0.2800
+iter   50  adv loss 0.0128  4520s  NashConv  2p 0.0717  3p 0.1177  4p 0.3238
+iter   55  adv loss 0.0126  4990s  NashConv  2p 0.0626  3p 0.0877  4p 0.2465
+iter   60  adv loss 0.0131  5471s  NashConv  2p 0.0396  3p 0.1132  4p 0.2711
+iter   65  adv loss 0.0140  5946s  NashConv  2p 0.0443  3p 0.1056  4p 0.3972
+iter   70  adv loss 0.0136  6425s  NashConv  2p 0.0435  3p 0.1035  4p 0.4043
+iter   75  adv loss 0.0135  6905s  NashConv  2p 0.0456  3p 0.1127  4p 0.3970
+iter   80  adv loss 0.0133  7390s  NashConv  2p 0.0410  3p 0.1009  4p 0.3679
+iter   85  adv loss 0.0137  7877s  NashConv  2p 0.0286  3p 0.1204  4p 0.4339
+iter   90  adv loss 0.0140  8358s  NashConv  2p 0.0509  3p 0.1198  4p 0.3196
+iter   95  adv loss 0.0135  8861s  NashConv  2p 0.0603  3p 0.1097  4p 0.3549
+iter  100  adv loss 0.0139  9356s  NashConv  2p 0.0473  3p 0.1093  4p 0.3174
+iter  105  adv loss 0.0136  9842s  NashConv  2p 0.0499  3p 0.0944  4p 0.2838
+iter  110  adv loss 0.0138  10333s  NashConv  2p 0.0671  3p 0.0824  4p 0.2756
+iter  115  adv loss 0.0140  10817s  NashConv  2p 0.0601  3p 0.0720  4p 0.2939
+iter  120  adv loss 0.0142  11308s  NashConv  2p 0.0573  3p 0.0665  4p 0.2490
+iter  125  adv loss 0.0139  11783s  NashConv  2p 0.0471  3p 0.0644  4p 0.2621
+iter  130  adv loss 0.0146  12283s  NashConv  2p 0.0448  3p 0.0630  4p 0.2178
+iter  135  adv loss 0.0142  12801s  NashConv  2p 0.0491  3p 0.0730  4p 0.2463
+iter  140  adv loss 0.0136  13319s  NashConv  2p 0.0517  3p 0.0810  4p 0.2517
+iter  145  adv loss 0.0138  13809s  NashConv  2p 0.0449  3p 0.0740  4p 0.3105
+iter  150  adv loss 0.0139  14311s  NashConv  2p 0.0423  3p 0.0799  4p 0.2781
+iter  155  adv loss 0.0134  14825s  NashConv  2p 0.0308  3p 0.0794  4p 0.3135
+iter  160  adv loss 0.0135  15334s  NashConv  2p 0.0318  3p 0.0757  4p 0.2810
+iter  165  adv loss 0.0137  15872s  NashConv  2p 0.0375  3p 0.0904  4p 0.3242
+iter  170  adv loss 0.0144  16402s  NashConv  2p 0.0471  3p 0.0899  4p 0.2878
+iter  175  adv loss 0.0139  16934s  NashConv  2p 0.0463  3p 0.0917  4p 0.3433
+iter  180  adv loss 0.0140  17462s  NashConv  2p 0.0624  3p 0.0952  4p 0.3402
+iter  185  adv loss 0.0139  18036s  NashConv  2p 0.0466  3p 0.1067  4p 0.3440
+iter  190  adv loss 0.0138  18605s  NashConv  2p 0.0331  3p 0.1102  4p 0.3327
+iter  195  adv loss 0.0138  19207s  NashConv  2p 0.0351  3p 0.1066  4p 0.3447
+iter  200  adv loss 0.0140  19814s  NashConv  2p 0.0350  3p 0.0943  4p 0.2581
+Saved results/kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_features_ens5_decay_train2-3p_seed0.csv
+Saved results/kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_features_ens5_decay_train2-3p_seed0.csv
+Saved results/kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_features_ens5_decay_train2-3p_seed0.csv
+Saved results/kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_features_ens5_decay_train2-3p_seed0.policy.weights.h5

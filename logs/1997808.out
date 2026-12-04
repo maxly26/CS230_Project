@@ -1,0 +1,22 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795124475.346852 3223892 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795124475.415064 3223892 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795124478.782013 3223892 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1795124480.490547 3223892 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [2] players, flatmlp (31,763 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0090  73s  NashConv  2p 2.5417
+iter   10  adv loss 0.0076  146s  NashConv  2p 1.3195
+iter   15  adv loss 0.0071  224s  NashConv  2p 1.0413
+iter   20  adv loss 0.0072  302s  NashConv  2p 0.8501
+iter   25  adv loss 0.0065  387s  NashConv  2p 0.9134
+iter   30  adv loss 0.0067  471s  NashConv  2p 0.5735
+iter   35  adv loss 0.0064  557s  NashConv  2p 0.6568
+iter   40  adv loss 0.0064  641s  NashConv  2p 0.5922
+iter   45  adv loss 0.0064  731s  NashConv  2p 0.5545
+iter   50  adv loss 0.0063  815s  NashConv  2p 0.5302
+iter   55  adv loss 0.0064  902s  NashConv  2p 0.5045
+iter   60  adv loss 0.0066  984s  NashConv  2p 0.5119
+Saved results/leduc_poker_2p_flatmlp_tokensrelative_train_steps1000_lr0.003_seed0.csv
+Saved results/leduc_poker_2p_flatmlp_tokensrelative_train_steps1000_lr0.003_seed0.policy.weights.h5

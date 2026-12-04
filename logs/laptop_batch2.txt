@@ -1,0 +1,5 @@
+2p_tokenmlp_nopos_traincap2-4_seed0 train --model tokenmlp --encoding nopos --train-caps 2 4 --seed 0
+2p_tokenmlp_nopos_traincap2-4_seed3 train --model tokenmlp --encoding nopos --train-caps 2 4 --seed 3
+2p_tokenmlp_nopos_traincap2-4_seed4 train --model tokenmlp --encoding nopos --train-caps 2 4 --seed 4
+2p_tokenmlp_pot_traincap2-4_seed4 train --model tokenmlp --encoding pot --train-caps 2 4 --seed 4
+2p_tokenmlp_nopos_traincap2_seed4 train --model tokenmlp --encoding nopos --train-caps 2 --seed 4

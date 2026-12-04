@@ -1,0 +1,15 @@
+{
+  "game": "leduc_poker",
+  "players": 2,
+  "model": "mlp",
+  "iterations": 200,
+  "traversals": 300,
+  "train_steps": 200,
+  "batch_size": 512,
+  "lr": 0.001,
+  "warmup": 0,
+  "d_model": 32,
+  "layers": 2,
+  "eval_every": 5,
+  "seed": 2
+}

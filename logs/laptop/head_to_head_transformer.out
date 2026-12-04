@@ -1,0 +1,46 @@
+
+transformer: 5 arm B agents x 5 arm A agents, 20000 deals per match, each played from both seats
+  Each agent's own end-of-training check, bb/100 against fixed opponents (it should clearly beat always call):
+    holdem_transformer_armA_seed0    vs random   +85.3   vs always call    +6.1 (± 1.2)   vs always raise    +1.9
+    holdem_transformer_armA_seed1    vs random  +114.7   vs always call    +6.9 (± 1.3)   vs always raise    +5.9
+    holdem_transformer_armA_seed2    vs random   +90.3   vs always call    +4.8 (± 1.2)   vs always raise    +1.6
+    holdem_transformer_armA_seed3    vs random  +115.1   vs always call   +12.6 (± 1.2)   vs always raise   +15.9
+    holdem_transformer_armA_seed4    vs random  +116.5   vs always call    +7.3 (± 1.3)   vs always raise   +17.8
+    holdem_transformer_armB_seed0    vs random   +78.3   vs always call    +3.2 (± 1.2)   vs always raise    +8.2
+    holdem_transformer_armB_seed1    vs random   +82.4   vs always call    +8.4 (± 1.2)   vs always raise   +19.5
+    holdem_transformer_armB_seed2    vs random   +73.3   vs always call    +6.0 (± 1.2)   vs always raise   +11.5
+    holdem_transformer_armB_seed3    vs random   +87.2   vs always call    +5.4 (± 1.3)   vs always raise   +10.5
+    holdem_transformer_armB_seed4    vs random   +83.9   vs always call    +1.3 (± 1.4)   vs always raise    +5.9
+  Matches (bb/100 won by the B agent; ± = deal noise only):
+    B seed 0 vs A seed 0:    -2.5 (± 1.2)   [B as big blind -1, as small blind -4]   14 s
+    B seed 0 vs A seed 1:    -0.4 (± 1.5)   [B as big blind +1, as small blind -1]   14 s
+    B seed 0 vs A seed 2:    -1.3 (± 1.3)   [B as big blind -1, as small blind -1]   14 s
+    B seed 0 vs A seed 3:    -7.7 (± 1.5)   [B as big blind -9, as small blind -7]   15 s
+    B seed 0 vs A seed 4:    -3.4 (± 1.5)   [B as big blind -3, as small blind -3]   14 s
+    B seed 1 vs A seed 0:    +4.5 (± 1.1)   [B as big blind +5, as small blind +4]   16 s
+    B seed 1 vs A seed 1:    +5.7 (± 1.3)   [B as big blind +5, as small blind +6]   16 s
+    B seed 1 vs A seed 2:    +5.4 (± 1.1)   [B as big blind +5, as small blind +6]   15 s
+    B seed 1 vs A seed 3:    -0.9 (± 1.3)   [B as big blind -2, as small blind -0]   16 s
+    B seed 1 vs A seed 4:    +2.9 (± 1.4)   [B as big blind +2, as small blind +4]   16 s
+    B seed 2 vs A seed 0:    +0.0 (± 1.1)   [B as big blind +2, as small blind -2]   14 s
+    B seed 2 vs A seed 1:    -0.1 (± 1.4)   [B as big blind +1, as small blind -1]   14 s
+    B seed 2 vs A seed 2:    +0.0 (± 1.1)   [B as big blind +1, as small blind -0]   14 s
+    B seed 2 vs A seed 3:    -6.4 (± 1.3)   [B as big blind -7, as small blind -6]   15 s
+    B seed 2 vs A seed 4:    -1.8 (± 1.3)   [B as big blind -1, as small blind -2]   14 s
+    B seed 3 vs A seed 0:    -0.2 (± 1.2)   [B as big blind +0, as small blind -0]   13 s
+    B seed 3 vs A seed 1:    +1.9 (± 1.4)   [B as big blind +1, as small blind +3]   14 s
+    B seed 3 vs A seed 2:    +1.6 (± 1.2)   [B as big blind +1, as small blind +2]   14 s
+    B seed 3 vs A seed 3:    -5.0 (± 1.4)   [B as big blind -7, as small blind -3]   15 s
+    B seed 3 vs A seed 4:    -0.8 (± 1.4)   [B as big blind -2, as small blind +1]   15 s
+    B seed 4 vs A seed 0:    -3.2 (± 1.5)   [B as big blind +2, as small blind -9]   13 s
+    B seed 4 vs A seed 1:    -3.1 (± 1.8)   [B as big blind +1, as small blind -7]   13 s
+    B seed 4 vs A seed 2:    -2.8 (± 1.6)   [B as big blind +1, as small blind -7]   13 s
+    B seed 4 vs A seed 3:    -7.9 (± 1.8)   [B as big blind -6, as small blind -10]   13 s
+    B seed 4 vs A seed 4:    -5.3 (± 1.8)   [B as big blind -2, as small blind -8]   13 s
+
+  transformer: arm B wins -1.2 bb/100 from arm A, averaged over 25 matches
+    ± 1.8 standard error across training seeds, t = -0.68, df = 4, two-sided p = 0.532
+    arm B won 8 of the 25 matches
+    each B agent, averaged over the A agents: seed 0 -3.1, seed 1 +3.5, seed 2 -1.6, seed 3 -0.5, seed 4 -4.5
+    each A agent, averaged over the B agents (B's winnings): seed 0 -0.3, seed 1 +0.8, seed 2 +0.6, seed 3 -5.6, seed 4 -1.7
+  Saved results/diag_holdem/head_to_head/head_to_head_transformer_5Bx5A_20000deals.json / .csv

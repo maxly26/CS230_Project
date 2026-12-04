@@ -1,0 +1,10 @@
+2026-12-02 00:57:03 start 2p_tokenmlp_nopos_traincap2-4_seed3
+2026-12-02 00:57:03 start 2p_tokenmlp_nopos_traincap2-4_seed0
+2026-12-02 00:57:03 start 2p_tokenmlp_nopos_traincap2-4_seed4
+2026-12-02 04:09:47 end 2p_tokenmlp_nopos_traincap2-4_seed3 (exit code 0)
+2026-12-02 04:09:47 start 2p_tokenmlp_pot_traincap2-4_seed4
+2026-12-02 04:09:53 end 2p_tokenmlp_nopos_traincap2-4_seed0 (exit code 0)
+2026-12-02 04:09:53 start 2p_tokenmlp_nopos_traincap2_seed4
+2026-12-02 04:11:53 end 2p_tokenmlp_nopos_traincap2-4_seed4 (exit code 0)
+2026-12-02 06:19:20 end 2p_tokenmlp_nopos_traincap2_seed4 (exit code 0)
+2026-12-02 06:51:33 end 2p_tokenmlp_pot_traincap2-4_seed4 (exit code 0)

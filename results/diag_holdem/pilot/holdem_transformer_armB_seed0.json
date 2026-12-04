@@ -1,0 +1,130 @@
+{
+  "name": "holdem_transformer_armB_seed0",
+  "label": "FEASIBILITY CHECK (pilot, 1 seed): not a scientific result",
+  "game": "universal_poker(betting=limit,numPlayers=2,numRounds=4,blind=10 5,firstPlayer=2 1 1 1,numSuits=4,numRanks=13,numHoleCards=2,numBoardCards=0 3 1 1,raiseSize=10 10 20 20,maxRaises=3 4 4 4,bettingAbstraction=fcpa)",
+  "arm": "B",
+  "wager_features": true,
+  "model": "transformer",
+  "settings": {
+    "model": "transformer",
+    "arm": "B",
+    "seed": 0,
+    "iterations": 5,
+    "traversals": 200,
+    "train_steps": 200,
+    "batch_size": 256,
+    "lr": 0.003,
+    "warmup": 20,
+    "d_model": 32,
+    "layers": 2,
+    "memory_size": 1000000,
+    "eval_deals": 2000,
+    "eval_seed": 12345,
+    "out_dir": "results/diag_holdem/pilot",
+    "reference": false
+  },
+  "input_shape": [
+    32,
+    14
+  ],
+  "num_params": 29987,
+  "nash_conv": "disabled",
+  "timing": {
+    "traversal_s": 242.44570231670514,
+    "adv_train_s": 92.96370407100767,
+    "policy_train_s": 9.623266143724322,
+    "eval_s": 3.3145359102636576,
+    "train_wall_s": 345.03313419176266,
+    "nodes": 391085,
+    "us_per_node": 619.9309672237624,
+    "adv_trainings": 10,
+    "s_per_adv_training": 9.296370407100767,
+    "eval_hands": 12000
+  },
+  "peak_rss_mb": 1327.73046875,
+  "reload_max_abs_diff": 0.0,
+  "evaluation": {
+    "random": {
+      "bb_per_100": 91.475,
+      "se": 5.7774649923966805,
+      "as_big_blind": 116.25000000000001,
+      "as_small_blind": 66.7,
+      "hands": 4000
+    },
+    "always_call": {
+      "bb_per_100": -6.95,
+      "se": 4.010316704455524,
+      "as_big_blind": 9.65,
+      "as_small_blind": -23.549999999999997,
+      "hands": 4000
+    },
+    "always_raise": {
+      "bb_per_100": -48.425,
+      "se": 13.401905283209176,
+      "as_big_blind": -19.2,
+      "as_small_blind": -77.64999999999999,
+      "hands": 4000
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "traversal_s": 54.55275303591043,
+      "adv_train_s": 17.993673820979893,
+      "adv_loss": 0.02570804371498525,
+      "nodes": 105844,
+      "adv_memory": 20653,
+      "strategy_memory": 31428
+    },
+    {
+      "iteration": 2,
+      "traversal_s": 55.93985857302323,
+      "adv_train_s": 18.118710888084024,
+      "adv_loss": 0.02533364575356245,
+      "nodes": 86307,
+      "adv_memory": 37749,
+      "strategy_memory": 57949
+    },
+    {
+      "iteration": 3,
+      "traversal_s": 33.18869634717703,
+      "adv_train_s": 19.01113929459825,
+      "adv_loss": 0.02074147667735815,
+      "nodes": 50393,
+      "adv_memory": 48518,
+      "strategy_memory": 72793
+    },
+    {
+      "iteration": 4,
+      "traversal_s": 53.609107591211796,
+      "adv_train_s": 18.81529001472518,
+      "adv_loss": 0.02032265719026327,
+      "nodes": 83687,
+      "adv_memory": 65628,
+      "strategy_memory": 97458
+    },
+    {
+      "iteration": 5,
+      "traversal_s": 45.155286769382656,
+      "adv_train_s": 19.02489005262032,
+      "adv_loss": 0.02173184510320425,
+      "nodes": 64854,
+      "adv_memory": 80540,
+      "strategy_memory": 116476
+    }
+  ],
+  "machine": {
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "logical_cpus": 64,
+    "ram_gb": null,
+    "python": "3.12.3",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.4",
+    "tf_devices": [
+      "CPU"
+    ]
+  },
+  "openspiel": "2.0.2"
+}

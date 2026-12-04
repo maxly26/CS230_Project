@@ -1,0 +1,49 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795223076.439161  313874 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1795223081.165196  313874 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+kuhn_poker, train on [2, 3] players, zero-shot on [4], transformer (shared) (29,818 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0159  529s  NashConv  2p 0.1256  3p 0.3634  4p 0.8006
+iter   10  adv loss 0.0118  1073s  NashConv  2p 0.1920  3p 0.2348  4p 0.4549
+iter   15  adv loss 0.0144  1623s  NashConv  2p 0.1440  3p 0.2625  4p 0.4935
+iter   20  adv loss 0.0120  2173s  NashConv  2p 0.0510  3p 0.1516  4p 0.3186
+iter   25  adv loss 0.0145  2730s  NashConv  2p 0.0981  3p 0.2103  4p 0.3674
+iter   30  adv loss 0.0137  3292s  NashConv  2p 0.1033  3p 0.1751  4p 0.4327
+iter   35  adv loss 0.0130  3865s  NashConv  2p 0.0658  3p 0.1174  4p 0.4997
+iter   40  adv loss 0.0141  4423s  NashConv  2p 0.0885  3p 0.1473  4p 0.5021
+iter   45  adv loss 0.0140  4991s  NashConv  2p 0.0706  3p 0.1744  4p 0.5494
+iter   50  adv loss 0.0134  5558s  NashConv  2p 0.0518  3p 0.1335  4p 0.4299
+iter   55  adv loss 0.0129  6138s  NashConv  2p 0.4336  3p 0.8818  4p 1.2112
+iter   60  adv loss 0.0132  6701s  NashConv  2p 0.0649  3p 0.1934  4p 0.5100
+iter   65  adv loss 0.0135  7274s  NashConv  2p 0.0979  3p 0.1446  4p 0.3076
+iter   70  adv loss 0.0139  7843s  NashConv  2p 0.2267  3p 0.1677  4p 0.2941
+iter   75  adv loss 0.0142  8414s  NashConv  2p 0.0657  3p 0.1276  4p 0.4431
+iter   80  adv loss 0.0138  8996s  NashConv  2p 0.0424  3p 0.1189  4p 0.4046
+iter   85  adv loss 0.0134  9573s  NashConv  2p 0.0596  3p 0.1621  4p 0.5056
+iter   90  adv loss 0.0134  10159s  NashConv  2p 0.0378  3p 0.1230  4p 0.4702
+iter   95  adv loss 0.0136  10731s  NashConv  2p 0.0607  3p 0.1159  4p 0.3470
+iter  100  adv loss 0.0131  11298s  NashConv  2p 0.1426  3p 0.1396  4p 0.4386
+iter  105  adv loss 0.0135  11864s  NashConv  2p 0.0626  3p 0.1270  4p 0.2955
+iter  110  adv loss 0.0134  12431s  NashConv  2p 0.1534  3p 0.1302  4p 0.2420
+iter  115  adv loss 0.0139  12999s  NashConv  2p 0.0685  3p 0.1217  4p 0.3277
+iter  120  adv loss 0.0142  13567s  NashConv  2p 0.1622  3p 0.1770  4p 0.2691
+iter  125  adv loss 0.0141  14133s  NashConv  2p 0.0932  3p 0.1666  4p 0.4287
+iter  130  adv loss 0.0148  14701s  NashConv  2p 0.0585  3p 0.1081  4p 0.3325
+iter  135  adv loss 0.0142  15266s  NashConv  2p 0.1026  3p 0.1485  4p 0.4281
+iter  140  adv loss 0.0139  15843s  NashConv  2p 0.0763  3p 0.1551  4p 0.6389
+iter  145  adv loss 0.0143  16410s  NashConv  2p 0.0539  3p 0.0854  4p 0.3177
+iter  150  adv loss 0.0134  16973s  NashConv  2p 0.0601  3p 0.1179  4p 0.3739
+iter  155  adv loss 0.0134  17548s  NashConv  2p 0.3116  3p 0.3968  4p 0.7518
+iter  160  adv loss 0.0132  18119s  NashConv  2p 0.0959  3p 0.1736  4p 0.3518
+iter  165  adv loss 0.0130  18691s  NashConv  2p 0.0708  3p 0.0946  4p 0.3333
+iter  170  adv loss 0.0138  19265s  NashConv  2p 0.0886  3p 0.1549  4p 0.4569
+iter  175  adv loss 0.0133  19835s  NashConv  2p 0.0366  3p 0.0832  4p 0.3255
+iter  180  adv loss 0.0135  20407s  NashConv  2p 0.0739  3p 0.1129  4p 0.2666
+iter  185  adv loss 0.0144  20975s  NashConv  2p 0.0700  3p 0.1052  4p 0.2800
+iter  190  adv loss 0.0141  21535s  NashConv  2p 0.1256  3p 0.1457  4p 0.3620
+iter  195  adv loss 0.0141  22086s  NashConv  2p 0.1289  3p 0.2050  4p 0.4599
+iter  200  adv loss 0.0141  22652s  NashConv  2p 0.0536  3p 0.0967  4p 0.2759
+Saved results/kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_rel-actor-distance_train2-3p_seed0.csv
+Saved results/kuhn_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_rel-actor-distance_train2-3p_seed0.csv
+Saved results/kuhn_poker_4p_transformer_tokensrelative_train_steps1000_lr0.003_rel-actor-distance_train2-3p_seed0.csv
+Saved results/kuhn_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_rel-actor-distance_train2-3p_seed0.policy.weights.h5

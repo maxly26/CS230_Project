@@ -1,0 +1,21 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795124565.997503 3226503 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795124566.076127 3226503 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795124569.276704 3226503 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1795124570.859750 3226503 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [2] players, mlp (21,123 parameters, policy 75,011); 300 traversals per (game, seat), 1000 SGD steps per training
+iter    5  adv loss 0.0132  50s  NashConv  2p 2.8643
+iter   10  adv loss 0.0142  106s  NashConv  2p 1.7475
+iter   15  adv loss 0.0145  161s  NashConv  2p 1.5235
+iter   20  adv loss 0.0131  221s  NashConv  2p 1.1628
+iter   25  adv loss 0.0134  290s  NashConv  2p 1.1942
+iter   30  adv loss 0.0144  349s  NashConv  2p 0.9709
+iter   35  adv loss 0.0127  408s  NashConv  2p 0.9125
+iter   40  adv loss 0.0131  476s  NashConv  2p 0.9274
+iter   45  adv loss 0.0121  540s  NashConv  2p 0.6891
+iter   50  adv loss 0.0128  603s  NashConv  2p 0.8274
+iter   55  adv loss 0.0120  665s  NashConv  2p 0.7293
+iter   60  adv loss 0.0129  726s  NashConv  2p 0.7938
+Saved results/leduc_poker_2p_mlp_train_steps1000_lr0.003_arch-openspiel_seed0.csv

@@ -1,0 +1,29 @@
+2026-11-22T04:47:51Z 2005381 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model tokenmlp --lr 0.001 --players 2 4 --eval-players 3 --seed 0
+2026-11-22T04:47:55Z 2005382 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model flatmlp --lr 0.003 --players 2 4 --eval-players 3 --seed 0
+2026-11-22T04:48:01Z 2005383 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 3 --eval-players 4 --seed 0
+2026-11-22T04:48:05Z 2005384 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 4 --eval-players 3 --seed 0
+2026-11-22T04:48:14Z 2005385 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model tokenmlp --lr 0.001 --players 2 4 --eval-players 3 --seed 1
+2026-11-22T04:48:18Z 2005386 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model flatmlp --lr 0.003 --players 2 4 --eval-players 3 --seed 1
+2026-11-22T04:48:25Z 2005387 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 3 --eval-players 4 --seed 1
+2026-11-22T04:48:28Z 2005388 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 4 --eval-players 3 --seed 1
+2026-11-22T04:48:38Z 2005389 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model tokenmlp --lr 0.001 --players 2 4 --eval-players 3 --seed 2
+2026-11-22T04:48:41Z 2005390 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model flatmlp --lr 0.003 --players 2 4 --eval-players 3 --seed 2
+2026-11-22T04:48:48Z 2005391 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 3 --eval-players 4 --seed 2
+2026-11-22T04:48:53Z 2005392 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 4 --eval-players 3 --seed 2
+2026-11-22T04:49:03Z 2005393 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model tokenmlp --lr 0.001 --players 2 4 --eval-players 3 --seed 3
+2026-11-22T04:49:06Z 2005394 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model flatmlp --lr 0.003 --players 2 4 --eval-players 3 --seed 3
+2026-11-22T04:49:10Z 2005395 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --players 2 4 --eval-players 3 --seed 3
+2026-11-22T04:49:14Z 2005396 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 3 --eval-players 4 --seed 3
+2026-11-22T04:49:17Z 2005397 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 4 --eval-players 3 --seed 3
+2026-11-22T04:49:20Z 2005398 --game kuhn_poker --iterations 200 --train-steps 1000 --model transformer --lr 0.003 --players 2 3 --eval-players 4 --seed 3
+2026-11-22T04:49:24Z 2005399 --game kuhn_poker --iterations 200 --train-steps 1000 --model transformer --lr 0.003 --players 2 4 --eval-players 3 --seed 3
+2026-11-22T04:49:27Z 2005400 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model tokenmlp --lr 0.001 --players 2 4 --eval-players 3 --seed 4
+2026-11-22T04:49:30Z 2005401 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model flatmlp --lr 0.003 --players 2 4 --eval-players 3 --seed 4
+2026-11-22T04:49:34Z 2005402 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --players 2 4 --eval-players 3 --seed 4
+2026-11-22T04:49:37Z 2005403 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 3 --eval-players 4 --seed 4
+2026-11-22T04:49:41Z 2005404 --game kuhn_poker --iterations 200 --train-steps 1000 --tokens relative --model transformer --lr 0.003 --mixing uniform --players 2 4 --eval-players 3 --seed 4
+2026-11-22T04:49:45Z 2005405 --game kuhn_poker --iterations 200 --train-steps 1000 --model transformer --lr 0.003 --players 2 3 --eval-players 4 --seed 4
+2026-11-22T04:49:48Z 2005406 --game kuhn_poker --iterations 200 --train-steps 1000 --model transformer --lr 0.003 --players 2 4 --eval-players 3 --seed 4
+2026-11-22T04:49:54Z 2005407 --game leduc_poker --players 2 --iterations 60 --train-steps 1000 --model transformer --mixing uniform --lr 0.0003 --seed 0 --results-dir results/tune_mix_uniform
+2026-11-22T04:49:59Z 2005408 --game leduc_poker --players 2 --iterations 60 --train-steps 1000 --model transformer --mixing uniform --lr 0.001 --seed 0 --results-dir results/tune_mix_uniform
+2026-11-22T04:50:02Z 2005409 --game leduc_poker --players 2 --iterations 60 --train-steps 1000 --model transformer --mixing uniform --lr 0.003 --seed 0 --results-dir results/tune_mix_uniform

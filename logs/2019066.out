@@ -1,0 +1,18 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795709948.348861 2939406 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1795709962.875910 2939406 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+t=100: done in 1935s
+t=150: done in 2163s
+t=160: done in 1906s
+t=170: done in 1977s
+t=180: done in 2160s
+t=190: done in 2148s
+t=200: done in 2171s
+t=210: done in 2167s
+t=220: done in 2155s
+t=230: done in 2049s
+t=250: done in 1774s
+t=270: done in 1710s
+t=300: done in 1715s
+Saved results/diag_wager/leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_train2-4p_seed1_diagnosis.csv

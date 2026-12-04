@@ -1,0 +1,49 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793651069.525533  171157 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1793651075.032887  171157 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1793651080.467571  171157 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+E0000 00:00:1793651083.951177  171157 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+kuhn_poker, 2 players, transformer (30,658 parameters)
+iter    5  NashConv 0.2041  adv loss 0.0229  320s
+iter   10  NashConv 0.1142  adv loss 0.0213  642s
+iter   15  NashConv 0.0860  adv loss 0.0165  965s
+iter   20  NashConv 0.0676  adv loss 0.0194  1288s
+iter   25  NashConv 0.0617  adv loss 0.0164  1611s
+iter   30  NashConv 0.0528  adv loss 0.0153  1934s
+iter   35  NashConv 0.0457  adv loss 0.0224  2258s
+iter   40  NashConv 0.0401  adv loss 0.0223  2582s
+iter   45  NashConv 0.0350  adv loss 0.0219  2906s
+iter   50  NashConv 0.0503  adv loss 0.0171  3231s
+iter   55  NashConv 0.0443  adv loss 0.0175  3557s
+iter   60  NashConv 0.0601  adv loss 0.0157  3882s
+iter   65  NashConv 0.0407  adv loss 0.0153  4208s
+iter   70  NashConv 0.0469  adv loss 0.0161  4533s
+iter   75  NashConv 0.0333  adv loss 0.0166  4859s
+iter   80  NashConv 0.0424  adv loss 0.0154  5185s
+iter   85  NashConv 0.0556  adv loss 0.0233  5513s
+iter   90  NashConv 0.0450  adv loss 0.0173  5840s
+iter   95  NashConv 0.0464  adv loss 0.0219  6167s
+iter  100  NashConv 0.0679  adv loss 0.0167  6495s
+iter  105  NashConv 0.0491  adv loss 0.0245  6823s
+iter  110  NashConv 0.0365  adv loss 0.0170  7152s
+iter  115  NashConv 0.0289  adv loss 0.0162  7480s
+iter  120  NashConv 0.0404  adv loss 0.0150  7807s
+iter  125  NashConv 0.0303  adv loss 0.0209  8134s
+iter  130  NashConv 0.0387  adv loss 0.0167  8462s
+iter  135  NashConv 0.0363  adv loss 0.0171  8792s
+iter  140  NashConv 0.0518  adv loss 0.0194  9120s
+iter  145  NashConv 0.0552  adv loss 0.0220  9450s
+iter  150  NashConv 0.0535  adv loss 0.0181  9780s
+iter  155  NashConv 0.0512  adv loss 0.0209  10108s
+iter  160  NashConv 0.0533  adv loss 0.0180  10436s
+iter  165  NashConv 0.0301  adv loss 0.0208  10765s
+iter  170  NashConv 0.0418  adv loss 0.0166  11094s
+iter  175  NashConv 0.0564  adv loss 0.0225  11424s
+iter  180  NashConv 0.0422  adv loss 0.0251  11754s
+iter  185  NashConv 0.0474  adv loss 0.0202  12084s
+iter  190  NashConv 0.0531  adv loss 0.0220  12414s
+iter  195  NashConv 0.0284  adv loss 0.0234  12745s
+iter  200  NashConv 0.0457  adv loss 0.0250  13074s
+Saved results/kuhn_poker_2p_transformer_train_steps1000_seed1.csv

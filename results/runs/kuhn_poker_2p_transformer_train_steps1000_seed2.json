@@ -1,0 +1,15 @@
+{
+  "game": "kuhn_poker",
+  "players": 2,
+  "model": "transformer",
+  "iterations": 200,
+  "traversals": 300,
+  "train_steps": 1000,
+  "batch_size": 512,
+  "lr": 0.0003,
+  "warmup": 20,
+  "d_model": 32,
+  "layers": 2,
+  "eval_every": 5,
+  "seed": 2
+}

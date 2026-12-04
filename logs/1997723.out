@@ -1,0 +1,28 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795104362.097237  791710 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1795104365.439275  791710 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)
+leduc_poker, train on [2, 4] players, zero-shot on [3], transformer (shared) (30,083 parameters); 300 traversals per (game, seat), 1000 SGD steps per training
+iter   10  adv loss 0.0050  3316s  NashConv  2p 1.3726  3p 1.8187
+iter   20  adv loss 0.0051  6636s  NashConv  2p 0.9080  3p 1.5284
+iter   30  adv loss 0.0049  9984s  NashConv  2p 1.2758  3p 2.1814
+iter   40  adv loss 0.0051  13705s  NashConv  2p 0.9853  3p 1.4412
+iter   50  adv loss 0.0056  17472s  NashConv  2p 1.3592  3p 1.4357
+iter   60  adv loss 0.0051  21161s  NashConv  2p 1.1940  3p 1.4805
+iter   70  adv loss 0.0051  24933s  NashConv  2p 0.6761  3p 1.2119
+iter   80  adv loss 0.0050  28595s  NashConv  2p 1.0691  3p 1.6288
+iter   90  adv loss 0.0050  32349s  NashConv  2p 0.9186  3p 1.5737
+iter  100  adv loss 0.0052  36166s  NashConv  2p 0.8225  3p 1.5449
+iter  110  adv loss 0.0050  39963s  NashConv  2p 0.7620  3p 1.4143
+iter  120  adv loss 0.0054  43797s  NashConv  2p 1.3297  3p 2.0197
+iter  130  adv loss 0.0055  47470s  NashConv  2p 1.2280  3p 1.4552
+iter  140  adv loss 0.0054  51154s  NashConv  2p 1.0104  3p 1.7497
+iter  150  adv loss 0.0054  54819s  NashConv  2p 1.3637  3p 1.7790
+iter  160  adv loss 0.0056  58539s  NashConv  2p 0.9970  3p 1.5990
+iter  170  adv loss 0.0055  62119s  NashConv  2p 1.1614  3p 1.8593
+iter  180  adv loss 0.0056  66041s  NashConv  2p 1.4555  3p 2.0849
+iter  190  adv loss 0.0055  70014s  NashConv  2p 1.0215  3p 1.5118
+iter  200  adv loss 0.0057  73960s  NashConv  2p 1.0465  3p 1.3858
+Saved results/leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_chips_train2-4p_seed0.csv
+Saved results/leduc_poker_3p_transformer_tokensrelative_train_steps1000_lr0.003_chips_train2-4p_seed0.csv
+Saved results/leduc_poker_2p_transformer_tokensrelative_train_steps1000_lr0.003_chips_train2-4p_seed0.policy.weights.h5
